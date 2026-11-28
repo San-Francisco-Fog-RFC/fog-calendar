@@ -80,7 +80,9 @@ def convert(export: dict, current: dict) -> list[dict]:
             if key:
                 row["venue"] = key
             else:
-                row["location"] = name
+                # No matching venue in events.yml: keep the address the Clubhouse sent.
+                address = (e.get("address") or "").strip()
+                row["location"] = f"{name}, {address}" if address else name
         out.append({k: row[k] for k in KEY_ORDER if k in row})
     return out
 
