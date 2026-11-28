@@ -210,7 +210,7 @@ events:
   date: '2026-09-27'
   time: '10:00'
   end_time: '19:00'
-  location: Folsom Street Fair, San Francisco
+  location: Folsom Street Fair, San Francisco, Folsom Street Fair, San Francisco
   category: community
   status: confirmed
   notes: 'Sunscreen on strangers, talk rugby, hand out Pathway to Rugby flyers. Shifts between 10am and 7pm. Volunteer: fundraising@fogrugby.com'
@@ -289,7 +289,7 @@ events:
   civicrm_id: 48
   title: The Fog turns 26
   date: '2026-10-14'
-  location: San Francisco
+  location: San Francisco, San Francisco, San Francisco
   category: community
   status: confirmed
   notes: Club anniversary. 26 years of inclusive rugby.
@@ -420,7 +420,7 @@ events:
   date: '2026-11-01'
   time: '18:30'
   end_time: '20:00'
-  location: 'Online — Google Meet: https://meet.google.com/nzr-ptjs-ogi'
+  location: 'Online — Google Meet: https://meet.google.com/nzr-ptjs-ogi, Online — Google Meet: https://meet.google.com/nzr-ptjs-ogi, San Francisco'
   category: board
   status: confirmed
   notes: All members welcome, with an open floor for questions. Send in-depth questions in advance to secretary@fogrugby.com.
@@ -561,7 +561,7 @@ events:
   date: '2026-11-21'
   time: '15:00'
   end_time: '21:00'
-  location: Minnie & Lovie Ward Recreational Center
+  location: Minnie & Lovie Ward Recreational Center, 650 Capitol Avenue, San Francisco 94112
   category: fixture
   status: confirmed
   notes: 'Preseason match #2, home match vs Baracus. Field and kickoff to be confirmed.'
@@ -639,7 +639,7 @@ events:
   title: Rucktacular 2026 — San Diego
   start: '2026-12-03'
   end: '2026-12-06'
-  location: San Diego
+  location: San Diego, San Diego
   category: tournament
   status: confirmed
   notes: 'Hosted by San Diego Armada. Thu: arrivals + Black''s Beach rugby. Fri: hotel check-in, Presidents'' meeting, drink-up. Sat: tournament + after party. Sun: Survivors Brunch. Interest form: see link. Travel details via the team chat.'
@@ -673,7 +673,7 @@ events:
   date: '2026-12-04'
   time: '16:00'
   end_time: '17:30'
-  location: San Diego — location TBD
+  location: San Diego — location TBD, San Diego — location TBD, San Francisco
   category: board
   status: confirmed
   notes: Club presidents meetup. Hotel check-in and welcome table open all day Friday.
@@ -695,7 +695,7 @@ events:
   date: '2026-12-05'
   time: 07:00
   end_time: '17:00'
-  location: San Diego — pitch TBC
+  location: San Diego — pitch TBC, San Diego — pitch TBC, San Francisco
   category: tournament
   status: confirmed
   notes: 7:00am coffee & snacks. 8:00am tournament begins — all-day rugby. Merch, vendors and free concessions all day. 4:30pm awards & closing ceremony.
@@ -753,7 +753,7 @@ events:
   civicrm_id: 111
   title: Friendly TBD / Preseason closer
   date: '2026-12-12'
-  location: TBD
+  location: TBD, TBD, San Francisco
   category: fixture
   status: tentative
   notes: Additional preseason friendlies may be added based on availability — details to players in early October.
@@ -804,9 +804,10 @@ events:
 - id: fog-2026-jingle-balls
   civicrm_id: 128
   title: Jingle Balls Out! Ball 2026
-  start: '2026-12-18'
-  end: '2026-12-19'
-  location: The Stud
+  date: '2026-12-18'
+  time: '21:00'
+  end_time: 02:00
+  location: The Stud, 1123 Folsom Street, San Francisco 94103
   category: social
   status: confirmed
   notes: "Forget the polite holiday mixers—the San Francisco Fog RFC is taking over The Stud on Friday, December 18th, and we’re going all out for the Jingle Balls Out! Ball.\r\n\r\nWhether you’re showing up in leather, latex, full drag, or your filthiest ugly sweater, this is the night to get festive and very merry with the Fog, from 9 PM to 2 AM.\r\n\r\nMusic by Fog Friend Subeaux to keep you dancing and prancing all night\r\nMC & Drag Performances by the fabulous Ariel Fantasea, and the Fogettes\r\nGo-Go Elves working the floor\r\nSexy Santa Photoshoot (naughty list encouraged)\r\nSilent Auction packed with goodies to fill your sack this year\r\nCoat Check & Fog Merch available on-site\r\nParty with a purpose: Every ticket, donation, and auction bid goes directly toward keeping San Francisco’s all-inclusive queer rugby team on the pitch — funding our gear, uniforms, field rentals, and tournament travel.\r\n\r\nGrab your tickets now, bring your crew, and let’s sleigh the night away. \U0001F384\
@@ -947,7 +948,7 @@ events:
   civicrm_id: 112
   title: Regular Season practice begins
   date: '2027-01-19'
-  location: San Francisco
+  location: San Francisco, San Francisco, San Francisco
   category: training
   status: confirmed
 - id: 2026-27-training-tue-20270119
@@ -1062,7 +1063,7 @@ events:
   civicrm_id: 113
   title: SF Fog vs Fresno (H)
   date: '2027-02-06'
-  location: San Francisco
+  location: San Francisco, San Francisco, San Francisco
   category: fixture
   status: confirmed
   notes: NCRFU Tier 3. Kickoff TBD. Subject to change — welcome to NorCal rugby.
@@ -1158,7 +1159,7 @@ events:
   civicrm_id: 114
   title: BA Baracus vs SF Fog (A)
   date: '2027-02-20'
-  location: TBC - San Francisco
+  location: TBC - San Francisco, TBC - San Francisco, San Francisco
   category: fixture
   status: confirmed
   notes: NCRFU Tier 3. Kickoff TBD. Subject to change — welcome to NorCal rugby.
@@ -1210,7 +1211,7 @@ events:
   civicrm_id: 115
   title: SF Fog vs Berkeley (H)
   date: '2027-02-27'
-  location: San Francisco
+  location: San Francisco, San Francisco, San Francisco
   category: fixture
   status: confirmed
   notes: NCRFU Tier 3. Kickoff TBD. Subject to change — welcome to NorCal rugby.
@@ -1312,7 +1313,7 @@ events:
   civicrm_id: 117
   title: Golden Dogs vs SF Fog (A)
   date: '2027-03-13'
-  location: TBC - Fresno
+  location: TBC - Fresno, TBC - Fresno, San Francisco
   category: fixture
   status: confirmed
   notes: NCRFU Tier 3. Kickoff TBD. Subject to change — welcome to NorCal rugby.
@@ -1364,7 +1365,7 @@ events:
   civicrm_id: 118
   title: SF Fog vs Mendocino Steam Donkeys (H)
   date: '2027-03-20'
-  location: San Francisco
+  location: San Francisco, San Francisco, San Francisco
   category: fixture
   status: confirmed
   notes: NCRFU Tier 3. Kickoff TBD. Subject to change — welcome to NorCal rugby.
@@ -1416,7 +1417,7 @@ events:
   civicrm_id: 119
   title: Redding vs SF Fog (A)
   date: '2027-03-27'
-  location: TBC - Redding
+  location: TBC - Redding, TBC - Redding, San Francisco
   category: fixture
   status: confirmed
   notes: NCRFU Tier 3. Kickoff TBD. Subject to change — welcome to NorCal rugby.
@@ -1518,7 +1519,7 @@ events:
   civicrm_id: 121
   title: SF Fog vs Stanislaus Harlots (H)
   date: '2027-04-10'
-  location: San Francisco
+  location: San Francisco, San Francisco, San Francisco
   category: fixture
   status: confirmed
   notes: NCRFU Tier 3. Kickoff TBD. Subject to change — welcome to NorCal rugby.
@@ -1570,7 +1571,7 @@ events:
   civicrm_id: 122
   title: Marin vs SF Fog (A)
   date: '2027-04-17'
-  location: TBC - Marin
+  location: TBC - Marin, TBC - Marin, San Francisco
   category: fixture
   status: confirmed
   notes: NCRFU Tier 3. Kickoff TBD. Subject to change — welcome to NorCal rugby.
@@ -1622,7 +1623,7 @@ events:
   civicrm_id: 123
   title: Chico vs SF Fog (A)
   date: '2027-04-24'
-  location: TBC - Chico
+  location: TBC - Chico, TBC - Chico, San Francisco
   category: fixture
   status: confirmed
   notes: NCRFU Tier 3. Kickoff TBD. Subject to change — welcome to NorCal rugby.
@@ -1718,7 +1719,7 @@ events:
   civicrm_id: 124
   title: NCRFU Semifinals (if qualified)
   date: '2027-05-08'
-  location: TBD
+  location: TBD, TBD, San Francisco
   category: fixture
   status: tentative
 - id: 2026-09-13-drop-in-touch-st-marys-optional-20270509
@@ -1769,7 +1770,7 @@ events:
   civicrm_id: 125
   title: NCRFU Finals (if qualified)
   date: '2027-05-15'
-  location: TBD
+  location: TBD, TBD, San Francisco
   category: fixture
   status: tentative
 - id: 2026-09-13-drop-in-touch-st-marys-optional-20270516

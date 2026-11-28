@@ -264,7 +264,7 @@
       "description": "Sunscreen on strangers, talk rugby, hand out Pathway to Rugby flyers. Shifts between 10am and 7pm. Volunteer: fundraising@fogrugby.com",
       "location": {
         "@type": "Place",
-        "name": "Folsom Street Fair, San Francisco",
+        "name": "Folsom Street Fair, San Francisco, Folsom Street Fair, San Francisco",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "San Francisco",
@@ -502,7 +502,7 @@
       "description": "Club anniversary. 26 years of inclusive rugby.",
       "location": {
         "@type": "Place",
-        "name": "San Francisco",
+        "name": "San Francisco, San Francisco, San Francisco",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "San Francisco",
@@ -897,7 +897,7 @@
       "description": "All members welcome, with an open floor for questions. Send in-depth questions in advance to secretary@fogrugby.com.",
       "location": {
         "@type": "Place",
-        "name": "Online — Google Meet: https://meet.google.com/nzr-ptjs-ogi",
+        "name": "Online — Google Meet: https://meet.google.com/nzr-ptjs-ogi, Online — Google Meet: https://meet.google.com/nzr-ptjs-ogi, San Francisco",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "San Francisco",
@@ -1332,7 +1332,7 @@
       "description": "Preseason match #2, home match vs Baracus. Field and kickoff to be confirmed.",
       "location": {
         "@type": "Place",
-        "name": "Minnie & Lovie Ward Recreational Center",
+        "name": "Minnie & Lovie Ward Recreational Center, 650 Capitol Avenue, San Francisco 94112",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "San Francisco",
@@ -1530,7 +1530,7 @@
       "description": "Hosted by San Diego Armada. Thu: arrivals + Black's Beach rugby. Fri: hotel check-in, Presidents' meeting, drink-up. Sat: tournament + after party. Sun: Survivors Brunch. Interest form: see link. Travel details via the team chat.",
       "location": {
         "@type": "Place",
-        "name": "San Diego",
+        "name": "San Diego, San Diego",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "San Diego",
@@ -1645,7 +1645,7 @@
       "description": "Club presidents meetup. Hotel check-in and welcome table open all day Friday.",
       "location": {
         "@type": "Place",
-        "name": "San Diego — location TBD",
+        "name": "San Diego — location TBD, San Diego — location TBD, San Francisco",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "San Diego",
@@ -1721,7 +1721,7 @@
       "description": "7:00am coffee & snacks. 8:00am tournament begins — all-day rugby. Merch, vendors and free concessions all day. 4:30pm awards & closing ceremony.",
       "location": {
         "@type": "Place",
-        "name": "San Diego — pitch TBC",
+        "name": "San Diego — pitch TBC, San Diego — pitch TBC, San Francisco",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "San Diego",
@@ -1949,7 +1949,7 @@
       "description": "Additional preseason friendlies may be added based on availability — details to players in early October.",
       "location": {
         "@type": "Place",
-        "name": "TBD",
+        "name": "TBD, TBD, San Francisco",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "San Francisco",
@@ -2081,8 +2081,8 @@
       "@type": "SocialEvent",
       "@id": "https://events.fogrugby.com/#event-fog-2026-jingle-balls",
       "name": "Jingle Balls Out! Ball 2026",
-      "startDate": "2026-12-18",
-      "endDate": "2026-12-19",
+      "startDate": "2026-12-18T21:00:00-08:00",
+      "endDate": "2026-12-19T02:00:00-08:00",
       "eventStatus": "https://schema.org/EventScheduled",
       "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
       "organizer": {
@@ -2105,7 +2105,7 @@
       "description": "Forget the polite holiday mixers—the San Francisco Fog RFC is taking over The Stud on Friday, December 18th, and we’re going all out for the Jingle Balls Out! Ball.\r\n\r\nWhether you’re showing up in leather, latex, full drag, or your filthiest ugly sweater, this is the night to get festive and very merry with the Fog, from 9 PM to 2 AM.\r\n\r\nMusic by Fog Friend Subeaux to keep you dancing and prancing all night\r\nMC & Drag Performances by the fabulous Ariel Fantasea, and the Fogettes\r\nGo-Go Elves working the floor\r\nSexy Santa Photoshoot (naughty list encouraged)\r\nSilent Auction packed with goodies to fill your sack this year\r\nCoat Check & Fog Merch available on-site\r\nParty with a purpose: Every ticket, donation, and auction bid goes directly toward keeping San Francisco’s all-inclusive queer rugby team on the pitch — funding our gear, uniforms, field rentals, and tournament travel.\r\n\r\nGrab your tickets now, bring your crew, and let’s sleigh the night away. 🎄🏉",
       "location": {
         "@type": "Place",
-        "name": "The Stud",
+        "name": "The Stud, 1123 Folsom Street, San Francisco 94103",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "San Francisco",
@@ -2383,7 +2383,7 @@
       ],
       "location": {
         "@type": "Place",
-        "name": "San Francisco",
+        "name": "San Francisco, San Francisco, San Francisco",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "San Francisco",
@@ -2738,7 +2738,7 @@
       "description": "NCRFU Tier 3. Kickoff TBD. Subject to change — welcome to NorCal rugby.",
       "location": {
         "@type": "Place",
-        "name": "San Francisco",
+        "name": "San Francisco, San Francisco, San Francisco",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "San Francisco",
@@ -3014,7 +3014,7 @@
       "description": "NCRFU Tier 3. Kickoff TBD. Subject to change — welcome to NorCal rugby.",
       "location": {
         "@type": "Place",
-        "name": "TBC - San Francisco",
+        "name": "TBC - San Francisco, TBC - San Francisco, San Francisco",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "San Francisco",
@@ -3171,7 +3171,7 @@
       "description": "NCRFU Tier 3. Kickoff TBD. Subject to change — welcome to NorCal rugby.",
       "location": {
         "@type": "Place",
-        "name": "San Francisco",
+        "name": "San Francisco, San Francisco, San Francisco",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "San Francisco",
@@ -3484,7 +3484,7 @@
       "description": "NCRFU Tier 3. Kickoff TBD. Subject to change — welcome to NorCal rugby.",
       "location": {
         "@type": "Place",
-        "name": "TBC - Fresno",
+        "name": "TBC - Fresno, TBC - Fresno, San Francisco",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Fresno",
@@ -3641,7 +3641,7 @@
       "description": "NCRFU Tier 3. Kickoff TBD. Subject to change — welcome to NorCal rugby.",
       "location": {
         "@type": "Place",
-        "name": "San Francisco",
+        "name": "San Francisco, San Francisco, San Francisco",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "San Francisco",
@@ -3798,7 +3798,7 @@
       "description": "NCRFU Tier 3. Kickoff TBD. Subject to change — welcome to NorCal rugby.",
       "location": {
         "@type": "Place",
-        "name": "TBC - Redding",
+        "name": "TBC - Redding, TBC - Redding, San Francisco",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Redding",
@@ -4111,7 +4111,7 @@
       "description": "NCRFU Tier 3. Kickoff TBD. Subject to change — welcome to NorCal rugby.",
       "location": {
         "@type": "Place",
-        "name": "San Francisco",
+        "name": "San Francisco, San Francisco, San Francisco",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "San Francisco",
@@ -4268,7 +4268,7 @@
       "description": "NCRFU Tier 3. Kickoff TBD. Subject to change — welcome to NorCal rugby.",
       "location": {
         "@type": "Place",
-        "name": "TBC - Marin",
+        "name": "TBC - Marin, TBC - Marin, San Francisco",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Marin County",
@@ -4425,7 +4425,7 @@
       "description": "NCRFU Tier 3. Kickoff TBD. Subject to change — welcome to NorCal rugby.",
       "location": {
         "@type": "Place",
-        "name": "TBC - Chico",
+        "name": "TBC - Chico, TBC - Chico, San Francisco",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Chico",
@@ -4700,7 +4700,7 @@
       ],
       "location": {
         "@type": "Place",
-        "name": "TBD",
+        "name": "TBD, TBD, San Francisco",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "San Francisco",
@@ -4856,7 +4856,7 @@
       ],
       "location": {
         "@type": "Place",
-        "name": "TBD",
+        "name": "TBD, TBD, San Francisco",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "San Francisco",
