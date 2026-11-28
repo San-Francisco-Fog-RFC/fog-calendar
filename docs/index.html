@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Club Calendar &amp; Fixtures | San Francisco Fog RFC</title>
+  <title>Club Calendar &amp; Fixtures | Fog Rugby</title>
   <meta name="description" content="Official match fixtures, trainings, Pathway to Rugby, tournaments, and social events for the San Francisco Fog RFC. Subscribe once and stay up to date.">
   <link rel="icon" type="image/png" href="assets/img/fog-crest-white.png">
 
@@ -6551,6 +6551,42 @@ Map: https://maps.app.goo.gl/D8iDm2Q5WLorWvwK7",
   <style>
     .card-status-pill.cancelled { background: #fdecea; color: #b42318; text-decoration: line-through; }
     /* Modal Wide styling for subscribe */
+    /* ---- Public event details view (read-only) ---- */
+    dialog.fog-dialog { margin: auto; max-height: calc(100dvh - 32px); }
+    dialog.fog-dialog[open] { display: flex; flex-direction: column; }
+    dialog.fog-dialog > form { display: flex; flex-direction: column; min-height: 0; }
+    dialog.fog-dialog .dialog-body { max-height: none; overflow-y: auto; min-height: 0; }
+    .dialog-header h3 { margin: 0; line-height: 1.25; overflow-wrap: anywhere; }
+    .dialog-close-btn { min-width: 40px; min-height: 40px; flex: none; border-radius: 2px; }
+    .dialog-close-btn:focus-visible, .ev-view a:focus-visible, .ev-actions .btn:focus-visible { outline: 3px solid var(--fog-light-blue, #24A0F1); outline-offset: 2px; }
+    #event-dialog.is-view .dialog-header { align-items: flex-start; gap: 12px; }
+    .ev-view { display: flex; flex-direction: column; min-height: 0; flex: 1 1 auto; }
+    .ev-view > .dialog-body { flex: 1 1 auto; }
+    .ev-view a:not(.btn) { color: var(--fog-blue, #006EB6); }
+    .ev-view[hidden], #event-form[hidden] { display: none !important; }
+    .ev-poster { display: block; width: 100%; max-height: 260px; object-fit: cover; background: #e9eef2; }
+    .ev-pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; }
+    .ev-facts { margin: 0 0 16px; display: grid; grid-template-columns: max-content 1fr; gap: 10px 16px; }
+    .ev-facts dt { font-size: 0.72rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: #4a5b66; padding-top: 3px; }
+    .ev-facts dd { margin: 0; color: var(--fog-dark-blue, #00243C); font-size: 1rem; line-height: 1.45; }
+    .ev-facts dd strong { display: block; font-weight: 700; }
+    .ev-facts dd .ev-sub { display: block; color: #4a5b66; font-size: 0.9rem; }
+    .ev-facts dd a { font-size: 0.9rem; font-weight: 700; }
+    .ev-notes { margin: 0; padding-top: 14px; border-top: 1px solid #dfe5ea; white-space: pre-line; overflow-wrap: anywhere; line-height: 1.55; color: #1c2b36; max-width: 62ch; }
+    .ev-notes:empty { display: none; }
+    .ev-actions { flex-wrap: wrap; justify-content: flex-start; }
+    .ev-actions .btn { text-decoration: none; }
+    .ev-actions .ev-primary { margin-right: auto; }
+    .ev-copied { font-size: 0.85rem; color: #1a6b3f; font-weight: 700; }
+    @media (max-width: 560px) {
+      dialog.fog-dialog { width: 100vw; max-width: 100vw; max-height: 100dvh; height: 100dvh; border-radius: 0; border-width: 0; }
+      .ev-facts { grid-template-columns: 1fr; gap: 2px 0; }
+      .ev-facts dd { margin-bottom: 10px; }
+      .ev-actions .btn { flex: 1 1 100%; justify-content: center; text-align: center; }
+      .ev-actions .ev-primary { margin-right: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) { dialog.fog-dialog::backdrop { backdrop-filter: none; } }
+
     .fog-dialog--wide {
       max-width: 840px !important;
       width: 95% !important;
@@ -7131,7 +7167,7 @@ Map: https://maps.app.goo.gl/D8iDm2Q5WLorWvwK7",
         <div class="card-header">
           <div class="card-header-copy">
             <div class="card-header-eyebrow">Official Match Fixtures &amp; Events</div>
-            <h1 class="card-title">SF Fog RFC &middot; Team Calendar</h1>
+            <h1 class="card-title">Fog Rugby &middot; Team Calendar</h1>
             <p class="card-subtitle">
               Matches, practice sessions at Raymond Kimbell &amp; Crocker Amazon, tournaments, and social events.
             </p>
@@ -7251,7 +7287,23 @@ Map: https://maps.app.goo.gl/D8iDm2Q5WLorWvwK7",
       <h3 id="dialog-event-title">Event Details</h3>
       <button type="button" class="dialog-close-btn" data-close="event-dialog" aria-label="Close dialog">&times;</button>
     </div>
-    <form id="event-form" method="dialog">
+    <!-- Read-only details shown to visitors. The editor form below is only used in admin mode. -->
+    <div id="event-view" class="ev-view" hidden>
+      <div class="dialog-body" tabindex="-1">
+        <img id="ev-poster" class="ev-poster" alt="" hidden>
+        <div id="ev-pills" class="ev-pills"></div>
+        <dl id="ev-facts" class="ev-facts"></dl>
+        <p id="ev-notes" class="ev-notes"></p>
+      </div>
+      <div class="dialog-footer ev-actions">
+        <a id="ev-cta" class="btn btn-primary btn-sm ev-primary" target="_blank" rel="noopener" hidden></a>
+        <button type="button" id="ev-ics" class="btn btn-secondary btn-sm">Add to calendar</button>
+        <a id="ev-gcal" class="btn btn-secondary btn-sm" target="_blank" rel="noopener">Google Calendar</a>
+        <button type="button" id="ev-copy" class="btn btn-secondary btn-sm">Copy link</button>
+        <span id="ev-copied" class="ev-copied" role="status" aria-live="polite"></span>
+      </div>
+    </div>
+    <form id="event-form" method="dialog" hidden>
       <div class="dialog-body">
         <div class="form-grid">
 
@@ -8006,8 +8058,6 @@ Map: https://maps.app.goo.gl/D8iDm2Q5WLorWvwK7",
       const REPO_NAME = 'fog-calendar';
       const FILE_PATH = 'events.yml';
       const LOCAL_PATH = '../events.yml';
-      const CIVICRM_API_URL = 'https://drupal.fogrugby.com/api/events.json';
-      const CIVICRM_FALLBACK_URL = 'https://fogrugby.koalahug.life/api/events.json';
       const GITHUB_RAW_FALLBACK = 'https://raw.githubusercontent.com/' + REPO_OWNER + '/' + REPO_NAME + '/main/' + FILE_PATH;
       const GITHUB_API_URL = 'https://api.github.com/repos/' + REPO_OWNER + '/' + REPO_NAME + '/contents/' + FILE_PATH;
 
@@ -8347,61 +8397,7 @@ Map: https://maps.app.goo.gl/D8iDm2Q5WLorWvwK7",
 
       // --- Data Loading & Normalization ---
       async function loadCalendarData() {
-        // 1. First attempt to load real-time events from CiviCRM REST endpoint
-        try {
-          let civiRes = null;
-          try {
-            civiRes = await fetch(CIVICRM_API_URL, { headers: { 'Accept': 'application/json' } });
-            if (!civiRes.ok) civiRes = null;
-          } catch (e) {
-            civiRes = null;
-          }
-
-          if (!civiRes) {
-            civiRes = await fetch(CIVICRM_FALLBACK_URL, { headers: { 'Accept': 'application/json' } });
-          }
-
-          if (civiRes && civiRes.ok) {
-            const civiData = await civiRes.json();
-            if (civiData && Array.isArray(civiData.events) && civiData.events.length > 0) {
-              const mappedEvents = civiData.events.map(ev => {
-                const sDate = ev.start ? new Date(ev.start) : null;
-                const eDate = ev.end ? new Date(ev.end) : null;
-                const pad = n => String(n).padStart(2, '0');
-                const dateStr = sDate ? `${sDate.getFullYear()}-${pad(sDate.getMonth() + 1)}-${pad(sDate.getDate())}` : '';
-                const timeStr = sDate ? `${pad(sDate.getHours())}:${pad(sDate.getMinutes())}` : '';
-                return {
-                  id: ev.id,
-                  uid: 'civi-' + ev.id,
-                  summary: ev.title,
-                  category: ev.category || 'community',
-                  date: dateStr,
-                  time: timeStr,
-                  location: ev.location || 'San Francisco, CA',
-                  notes: ev.summary || ev.description || '',
-                  status: ev.status || 'confirmed',
-                  rsvp_url: ev.rsvpUrl || 'https://register.fogrugby.com/portal/events',
-                  source: 'civicrm'
-                };
-              });
-
-              state.doc = { calendar_name: 'SF Fog Rugby (CiviCRM Live)', events: mappedEvents };
-              state.calendarName = 'SF Fog Rugby';
-              state.originalEvents = JSON.parse(JSON.stringify(mappedEvents));
-              state.events = JSON.parse(JSON.stringify(mappedEvents));
-              normalizeEventDates(state.events);
-              normalizeEventDates(state.originalEvents);
-              updateUnsavedCount();
-              renderViews();
-              console.log(`Loaded ${mappedEvents.length} events live from CiviCRM`);
-              return;
-            }
-          }
-        } catch (civiErr) {
-          console.warn('CiviCRM endpoint unavailable, falling back to repository events.yml:', civiErr);
-        }
-
-        // 2. Fallback to local / repository events.yml
+        // Events come from events.yml, which the Clubhouse sync rewrites.
         let yamlText = '';
         try {
           const localRes = await fetch(LOCAL_PATH);
@@ -8447,6 +8443,7 @@ Map: https://maps.app.goo.gl/D8iDm2Q5WLorWvwK7",
           normalizeEventDates(state.originalEvents);
           updateUnsavedCount();
           renderViews();
+          openEventFromHash();
         } catch (err) {
           console.error('YAML parse error:', err);
           alert('Error parsing events.yml: ' + err.message);
@@ -8565,7 +8562,7 @@ Map: https://maps.app.goo.gl/D8iDm2Q5WLorWvwK7",
             const chip = document.createElement('a');
             chip.className = 'event-chip cat-' + (ev.category || 'fixture') +
               (ev.status === 'tentative' ? ' status-tentative' : '');
-            chip.href = '#';
+            chip.href = '#event=' + encodeURIComponent(ev.id);
             chip.title = (ev.time ? fmtTime(ev.time) + ' · ' : '') + ev.title + ' (' + (CATEGORY_LABELS[ev.category] || 'Event') + ')' + (ev.location ? ' · ' + ev.location : '');
             chip.innerHTML = (ev.time ? '<span class="chip-time">' + fmtTime(ev.time) + '</span> ' : '') +
               escapeHtml(ev.title) + (ev.status === 'tentative' ? ' <span class="chip-tbc">TBC</span>' : '');
@@ -8757,8 +8754,11 @@ Map: https://maps.app.goo.gl/D8iDm2Q5WLorWvwK7",
         if (!rawEv) return;
         const ev = resolveEvent(rawEv);
 
+        if (!state.isAdmin) { showEventView(rawEv, ev); return; }
+        setEventDialogMode('edit');
+
         state.editingEventId = eventId;
-        elements.dialogEventTitle.textContent = state.isAdmin ? 'Edit Event' : 'Event Details';
+        elements.dialogEventTitle.textContent = 'Edit Event';
 
         elements.eventIdInput.value = ev.id;
         elements.eventIdInput.readOnly = true;
@@ -8806,7 +8806,149 @@ Map: https://maps.app.goo.gl/D8iDm2Q5WLorWvwK7",
         elements.eventDialog.showModal();
       }
 
+      // --- Read-only event details (what visitors see) ---
+      function setEventDialogMode(mode) {
+        const view = mode === 'view';
+        document.getElementById('event-view').hidden = !view;
+        elements.eventForm.hidden = view;
+        elements.eventDialog.classList.toggle('is-view', view);
+      }
+
+      function fmtLongDay(dStr) {
+        const d = parseLocalDate(formatDate(dStr));
+        return d.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' });
+      }
+
+      function eventWhen(ev) {
+        const times = ev.time ? fmtTime(ev.time) + (ev.end_time ? ' – ' + fmtTime(ev.end_time) : '') + ' PT' : '';
+        if (ev.rrule) {
+          const days = (String(ev.rrule).match(/BYDAY=([A-Z,]+)/) || [, ''])[1].split(',')
+            .map(x => ({ MO: 'Monday', TU: 'Tuesday', WE: 'Wednesday', TH: 'Thursday', FR: 'Friday', SA: 'Saturday', SU: 'Sunday' })[x]).filter(Boolean);
+          return { main: 'Every ' + (days.join(' and ') || 'week'), sub: times };
+        }
+        if (ev.start && ev.end && formatDate(ev.start) !== formatDate(ev.end)) {
+          return { main: fmtLongDay(ev.start) + ' to ' + fmtLongDay(ev.end), sub: times };
+        }
+        return { main: fmtLongDay(ev.date || ev.start), sub: times || (ev.status === 'tentative' ? 'Time to be confirmed' : '') };
+      }
+
+      function linkifyInto(node, text) {
+        node.textContent = '';
+        String(text || '').replace(/\r\n/g, '\n').trim().split(/(https?:\/\/[^\s<>"']+)/g).forEach((part, i) => {
+          if (i % 2) {
+            const clean = part.replace(/[.,;:!?)\]]+$/, '');
+            const a = document.createElement('a');
+            a.href = clean; a.textContent = clean; a.target = '_blank'; a.rel = 'noopener';
+            node.appendChild(a);
+            if (clean.length < part.length) node.appendChild(document.createTextNode(part.slice(clean.length)));
+          } else if (part) {
+            node.appendChild(document.createTextNode(part));
+          }
+        });
+      }
+
+      function safeHttpUrl(u) {
+        try { const x = new URL(u, location.href); return (x.protocol === 'https:' || x.protocol === 'http:') ? x.href : ''; } catch (e) { return ''; }
+      }
+
+      function gcalUrl(ev) {
+        const day = s => formatDate(s).replace(/-/g, '');
+        const nextDay = s => { const d = parseLocalDate(formatDate(s)); d.setDate(d.getDate() + 1); return formatDate(d).replace(/-/g, ''); };
+        const first = ev.date || ev.start;
+        let dates;
+        if (ev.time) {
+          const startT = String(ev.time).replace(':', '') + '00';
+          const endRaw = ev.end_time || (pad2((parseInt(ev.time, 10) + 2) % 24) + ':' + String(ev.time).split(':')[1]);
+          const overnight = endRaw <= ev.time;
+          dates = day(first) + 'T' + startT + '/' + (overnight ? nextDay(first) : day(first)) + 'T' + endRaw.replace(':', '') + '00';
+        } else {
+          dates = day(first) + '/' + nextDay(ev.end || first);
+        }
+        const q = new URLSearchParams({ action: 'TEMPLATE', text: ev.title || '', dates: dates, ctz: 'America/Los_Angeles' });
+        if (ev.location) q.set('location', ev.location);
+        const details = [String(ev.notes || '').slice(0, 800), ev.url || ''].filter(Boolean).join('\n\n');
+        if (details) q.set('details', details);
+        return 'https://calendar.google.com/calendar/render?' + q.toString();
+      }
+
+      function showEventView(rawEv, ev) {
+        setEventDialogMode('view');
+        state.editingEventId = null;
+        elements.dialogEventTitle.textContent = ev.title || 'Event';
+
+        const poster = document.getElementById('ev-poster');
+        const img = safeHttpUrl(ev.image);
+        const isDefault = !img || /coat-of-arms|fog-shield/.test(img) || img === ((state.doc && state.doc.default_image) || '');
+        poster.hidden = isDefault;
+        if (isDefault) { poster.removeAttribute('src'); } else { poster.src = img; poster.onerror = function () { poster.hidden = true; }; }
+
+        const statusClass = ({ tentative: 'tentative', cancelled: 'cancelled' })[ev.status];
+        document.getElementById('ev-pills').innerHTML =
+          '<span class="card-pill pill-' + escapeHtml(ev.category || 'fixture') + '">' + (CATEGORY_LABELS[ev.category] || 'Event') + '</span>' +
+          (statusClass ? '<span class="card-status-pill ' + statusClass + '">' + (ev.status === 'tentative' ? 'To be confirmed' : 'Cancelled') + '</span>' : '');
+
+        const when = eventWhen(ev);
+        const loc = String(ev.location || '');
+        const cut = loc.indexOf(', ');
+        const place = cut > 0 ? loc.slice(0, cut) : loc;
+        const addr = cut > 0 ? loc.slice(cut + 2) : '';
+        const mapUrl = loc && !/^tb[cd]\b/i.test(loc) ? 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(loc + (addr ? '' : ', San Francisco, CA')) : '';
+        document.getElementById('ev-facts').innerHTML =
+          '<dt>When</dt><dd><strong>' + escapeHtml(when.main) + '</strong>' + (when.sub ? '<span class="ev-sub">' + escapeHtml(when.sub) + '</span>' : '') + '</dd>' +
+          (loc ? '<dt>Where</dt><dd><strong>' + escapeHtml(place) + '</strong>' +
+            (addr ? '<span class="ev-sub">' + escapeHtml(addr) + '</span>' : '') +
+            (mapUrl ? '<a href="' + escapeHtml(mapUrl) + '" target="_blank" rel="noopener">Open in Maps<span class="fog-sr-only"> (new tab)</span></a>' : '') + '</dd>' : '');
+
+        linkifyInto(document.getElementById('ev-notes'), ev.notes);
+
+        const cta = document.getElementById('ev-cta');
+        const url = safeHttpUrl(ev.url || ev.rsvp_url);
+        cta.hidden = !url || ev.status === 'cancelled';
+        if (url) {
+          cta.href = url;
+          cta.textContent = /ticket/i.test(url) ? 'Get tickets' : (ev.category === 'social' || ev.category === 'community' || ev.category === 'pathway') ? 'RSVP / details' : 'More details';
+        }
+
+        document.getElementById('ev-gcal').href = gcalUrl(ev);
+        document.getElementById('ev-ics').onclick = function () {
+          const blob = new Blob([generateIcsText([rawEv], state.calendarName || 'Fog Rugby', state.calendarUrl || '')], { type: 'text/calendar' });
+          const a = document.createElement('a');
+          a.href = URL.createObjectURL(blob);
+          a.download = slugify(ev.title || 'fog-rugby-event') + '.ics';
+          document.body.appendChild(a); a.click(); a.remove();
+          setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
+        };
+        const copied = document.getElementById('ev-copied');
+        copied.textContent = '';
+        document.getElementById('ev-copy').onclick = function () {
+          const link = location.origin + location.pathname + '#event=' + encodeURIComponent(ev.id);
+          const done = function () { copied.textContent = 'Link copied'; };
+          if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(link).then(done, function () { window.prompt('Copy this link', link); });
+          else window.prompt('Copy this link', link);
+        };
+
+        try { history.replaceState(null, '', '#event=' + encodeURIComponent(ev.id)); } catch (e) {}
+        if (!elements.eventDialog.open) elements.eventDialog.showModal();
+        document.querySelector('#event-view .dialog-body').scrollTop = 0;
+      }
+
+      function openEventFromHash() {
+        const m = /^#event=(.+)$/.exec(location.hash);
+        if (!m) return;
+        let id = m[1];
+        try { id = decodeURIComponent(id); } catch (e) {}
+        if (state.events.some(e => e.id === id)) openEventModal(id);
+      }
+      window.addEventListener('hashchange', openEventFromHash);
+      elements.eventDialog.addEventListener('close', function () {
+        if (/^#event=/.test(location.hash)) { try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {} }
+      });
+      elements.eventDialog.addEventListener('click', function (e) {
+        if (e.target === elements.eventDialog) elements.eventDialog.close();
+      });
+
       function openNewEventModal(defaultDate) {
+        setEventDialogMode('edit');
         state.editingEventId = null;
         elements.dialogEventTitle.textContent = 'Add New Event';
 
