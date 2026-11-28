@@ -801,16 +801,18 @@ events:
   category: training
   status: confirmed
   notes: Thursdays 7:45–10:00pm at Crocker Amazon, then drinks at Pilsner Inn. Regular-season practice resumes 19 Jan 2027. Holiday break dates are best-guess — edit exdates once the coaches confirm.
-- id: civi-128
+- id: fog-2026-jingle-balls
   civicrm_id: 128
-  title: Balls Out Ball
+  title: Jingle Balls Out! Ball 2026
   start: '2026-12-18'
   end: '2026-12-19'
   location: The Stud
   category: social
   status: confirmed
-  notes: "Join us in merry and spirited celebration at our festive Jingle Balls Out! Ball!! Friday, December 18th, nestled within the heartwarming ambiance of The Stud, proudly presented by the San Francisco Fog RFC.\r\n\r\nDon your most cheerful attire—whether it's jolly reds, festive greens, or cozy winter wear. This soirée is your chance to embrace the holiday magic!\r\n\r\nFeaturing:\r\n\U0001F384 Dazzling Drag Performances\r\n\U0001F381 Enchanting Go-Go Elves\r\n\U0001F385\U0001F3FD Sexy Santa Photoshoot\r\n\U0001F98C Reindeer Games & More!\r\n\U0001F3B6 Vibrant Tunes spun by SF's Local DJs\r\n\U0001F457 Coat Check Available, along with a selection of Fog-themed goodies to brighten your night.\r\n\r\nCome and rein down the yuletide joy as we sleigh down, and revel in the holiday cheer. All proceeds from tickets and donations go towards training equipment, uniforms, field rentals, and travel expenses."
-  url: https://forbiddentickets.com/events/san-francisco-fog-rugby/370331a7da?token=8985e032ee1041971262f79020b50bd6c461af28
+  notes: "Forget the polite holiday mixers—the San Francisco Fog RFC is taking over The Stud on Friday, December 18th, and we’re going all out for the Jingle Balls Out! Ball.\r\n\r\nWhether you’re showing up in leather, latex, full drag, or your filthiest ugly sweater, this is the night to get festive and very merry with the Fog, from 9 PM to 2 AM.\r\n\r\nMusic by Fog Friend Subeaux to keep you dancing and prancing all night\r\nMC & Drag Performances by the fabulous Ariel Fantasea, and the Fogettes\r\nGo-Go Elves working the floor\r\nSexy Santa Photoshoot (naughty list encouraged)\r\nSilent Auction packed with goodies to fill your sack this year\r\nCoat Check & Fog Merch available on-site\r\nParty with a purpose: Every ticket, donation, and auction bid goes directly toward keeping San Francisco’s all-inclusive queer rugby team on the pitch — funding our gear, uniforms, field rentals, and tournament travel.\r\n\r\nGrab your tickets now, bring your crew, and let’s sleigh the night away. \U0001F384\
+    \U0001F3C9"
+  url: https://forbiddentickets.com/events/san-francisco-fog-rugby/370331a7da
+  image: https://forbiddentickets.com/media/pages/events/san-francisco-fog-rugby/370331a7da/d0fea55216-1795882859/fog-bob-event-poster-800x600.jpg
 - id: 2026-09-13-drop-in-touch-st-marys-optional-20261220
   civicrm_id: 15
   title: Sunday Drop-In Touch (SF Vintage) [Optional]
