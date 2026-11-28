@@ -40,6 +40,6 @@ jobs:
         run: |
           git config user.name "fog-calendar-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add events.yml docs/fog.ics docs/events.json docs/fullcalendar.json docs/schema-events.jsonld docs/openapi.yaml docs/index.html
+          git add events.yml docs/fog.ics docs/events.json docs/fullcalendar.json docs/schema-events.jsonld docs/openapi.yaml docs/index.html docs/go
           git diff --cached --quiet || git commit -m "sync: calendar from the Clubhouse (CiviCRM)"
           git push
