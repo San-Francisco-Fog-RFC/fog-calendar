@@ -791,16 +791,6 @@ events:
   category: training
   status: confirmed
   notes: Tuesdays 7:45–10:00pm at Raymond Kimbell. Regular-season practice resumes 19 Jan 2027. Holiday break dates are best-guess — edit exdates once the coaches confirm.
-- id: 2026-27-training-20261217
-  civicrm_id: 55
-  title: Fog Training (Thursday)
-  date: '2026-12-17'
-  time: '19:45'
-  end_time: '22:00'
-  venue: crocker-amazon
-  category: training
-  status: confirmed
-  notes: Thursdays 7:45–10:00pm at Crocker Amazon, then drinks at Pilsner Inn. Regular-season practice resumes 19 Jan 2027. Holiday break dates are best-guess — edit exdates once the coaches confirm.
 - id: fog-2026-jingle-balls
   civicrm_id: 128
   title: Jingle Balls Out! Ball 2026
@@ -837,16 +827,6 @@ events:
     Facebook: https://www.facebook.com/groups/139383596170951/
     Map: https://maps.app.goo.gl/D8iDm2Q5WLorWvwK7
   url: https://chat.whatsapp.com/Hou5lyxuAIRLQS6Pfne2Bt?mode=wwt
-- id: 2026-27-training-tue-20261222
-  civicrm_id: 80
-  title: Fog Training (Tuesday)
-  date: '2026-12-22'
-  time: '19:45'
-  end_time: '22:00'
-  venue: raymond-kimbell
-  category: training
-  status: confirmed
-  notes: Tuesdays 7:45–10:00pm at Raymond Kimbell. Regular-season practice resumes 19 Jan 2027. Holiday break dates are best-guess — edit exdates once the coaches confirm.
 - id: 2026-09-13-drop-in-touch-st-marys-optional-20261227
   civicrm_id: 16
   title: Sunday Drop-In Touch (SF Vintage) [Optional]
