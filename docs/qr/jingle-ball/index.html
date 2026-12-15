@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Jingle Balls Out! Ball 2026 | San Francisco Fog RFC</title>
-  <meta name="description" content="Friday, Dec 18, 2026 (9 PM – 2 AM) at The Stud, SF. Drag performances by Ariel Fantasea &amp; the Fogettes, music by Subeaux, Go-Go Elves, Sexy Santa photoshoot &amp; silent auction. $20 advance ($0 fees via Zelle) / $25 door.">
+  <meta name="description" content="Friday, Dec 18, 2026 (9 PM – 2 AM) at The Stud, SF. Drag performances by Ariel Fantasea &amp; the Fogettes, music by Subeaux, Go-Go Elves, Sexy Santa photoshoot &amp; silent auction. $20 advance / $25 door.">
   <link rel="canonical" href="https://events.fogrugby.com/qr/jingle-ball">
 
   <!-- OpenGraph & Twitter Social Previews -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="San Francisco Fog RFC">
   <meta property="og:title" content="Jingle Balls Out! Ball 2026 | San Francisco Fog RFC">
-  <meta property="og:description" content="Friday, Dec 18 (9 PM – 2 AM) at The Stud, SF. Drag, beats, Go-Go Elves, Sexy Santa &amp; silent auction. $20 advance ($0 fees via Zelle) / $25 door.">
+  <meta property="og:description" content="Friday, Dec 18 (9 PM – 2 AM) at The Stud, SF. Drag, beats, Go-Go Elves, Sexy Santa &amp; silent auction. $20 advance / $25 door.">
   <meta property="og:url" content="https://events.fogrugby.com/qr/jingle-ball">
   <meta property="og:image" content="https://events.fogrugby.com/assets/img/jingle-ball-2026/foghorn-header.png">
   <meta property="og:image:width" content="600">
@@ -19,7 +19,7 @@
   <meta property="og:image:alt" content="Jingle Balls Out! Ball 2026 — San Francisco Fog RFC holiday drag party at The Stud">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Jingle Balls Out! Ball 2026 | San Francisco Fog RFC">
-  <meta name="twitter:description" content="Friday, Dec 18 (9 PM – 2 AM) at The Stud, SF. $20 advance ($0 fees via Zelle) / $25 door.">
+  <meta name="twitter:description" content="Friday, Dec 18 (9 PM – 2 AM) at The Stud, SF. $20 advance / $25 door.">
   <meta name="twitter:image" content="https://events.fogrugby.com/assets/img/jingle-ball-2026/foghorn-header.png">
 
   <!-- Schema.org Event Structured Data -->
@@ -57,7 +57,7 @@
     "offers": [
       {
         "@type": "Offer",
-        "name": "Advance Ticket ($0 Fees via Zelle)",
+        "name": "General Admission Advance Ticket",
         "price": "20.00",
         "priceCurrency": "USD",
         "availability": "https://schema.org/InStock",
@@ -154,7 +154,6 @@
       --fog-dark-gray: #141718;
       --fog-black: #000000;
       --fog-white: #FFFFFF;
-      --fog-green: #157A38;
       --fog-radius-btn: 2px;
       --fog-radius-card: 4px;
     }
@@ -242,17 +241,6 @@
       color: var(--fog-dark-blue);
     }
 
-    .btn-light {
-      background-color: var(--fog-white);
-      border-color: var(--fog-white);
-      color: var(--fog-dark-blue);
-    }
-
-    .btn-light:hover {
-      background-color: var(--fog-gray);
-      border-color: var(--fog-gray);
-    }
-
     .btn-outline-light {
       background-color: transparent;
       border-color: var(--fog-white);
@@ -284,12 +272,6 @@
     .btn-outline-dark:hover {
       background-color: var(--fog-dark-blue);
       color: var(--fog-white);
-    }
-
-    .btn-copied {
-      background-color: var(--fog-green) !important;
-      border-color: var(--fog-green) !important;
-      color: var(--fog-white) !important;
     }
 
     /* Progress Pride Top Stripe */
@@ -500,20 +482,14 @@
       margin-bottom: 20px;
     }
 
-    /* Interactive Quantity & Guest Name */
+    /* Interactive Quantity & Direct Checkout Panel */
     .calc-panel {
       background-color: var(--fog-surface);
       border: 1px solid var(--fog-gray);
+      border-left: 4px solid var(--fog-blue);
       border-radius: var(--fog-radius-btn);
-      padding: 16px;
+      padding: 18px;
       margin-bottom: 18px;
-    }
-
-    .calc-row {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 14px;
-      margin-bottom: 14px;
     }
 
     .field-label {
@@ -523,7 +499,15 @@
       letter-spacing: 0.08em;
       text-transform: uppercase;
       color: var(--fog-dark-blue);
-      margin-bottom: 6px;
+      margin-bottom: 8px;
+    }
+
+    .qty-wrap {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 10px;
     }
 
     .qty-control {
@@ -536,13 +520,13 @@
     }
 
     .qty-btn {
-      width: 40px;
-      height: 40px;
+      width: 44px;
+      height: 44px;
       border: none;
       background-color: var(--fog-dark-blue);
       color: var(--fog-white);
       font-family: inherit;
-      font-size: 18px;
+      font-size: 20px;
       font-weight: 700;
       cursor: pointer;
       border-radius: 0;
@@ -553,138 +537,56 @@
     }
 
     .qty-value {
-      min-width: 48px;
+      min-width: 52px;
       text-align: center;
-      font-size: 16px;
+      font-size: 18px;
       font-weight: 700;
       color: var(--fog-dark-blue);
     }
 
     .total-readout {
-      margin-left: 12px;
-      font-size: 18px;
+      font-size: 20px;
       font-weight: 700;
       color: var(--fog-blue);
     }
 
-    .qty-wrap {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 6px;
-    }
-
-    .text-input {
-      width: 100%;
-      height: 40px;
-      padding: 8px 12px;
-      border: 1px solid var(--fog-dark-blue);
-      border-radius: var(--fog-radius-btn);
-      font-family: inherit;
-      font-size: 15px;
-      color: var(--fog-dark-gray);
-      background-color: var(--fog-white);
-    }
-
-    .text-input:focus {
-      outline: 2px solid var(--fog-light-blue);
-      outline-offset: 1px;
-    }
-
-    /* Recipient & Memo Copy Boxes */
-    .copy-box {
-      background-color: var(--fog-surface);
-      border: 1px solid var(--fog-gray);
-      border-left: 4px solid var(--fog-blue);
-      border-radius: var(--fog-radius-btn);
-      padding: 14px;
-      margin-bottom: 14px;
-    }
-
-    .copy-box__val {
-      font-size: 18px;
-      font-weight: 700;
-      color: var(--fog-dark-blue);
-      word-break: break-word;
-      margin-bottom: 4px;
-    }
-
-    .verified-note {
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--fog-green);
-      margin-bottom: 10px;
-    }
-
-    .copy-box .btn {
-      width: 100%;
-    }
-
-    .zelle-steps-qr {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 18px;
-      align-items: center;
-      margin-top: 18px;
-      padding-top: 18px;
-      border-top: 1px solid var(--fog-gray);
-    }
-
-    .step-list {
-      list-style: none;
-      display: grid;
-      gap: 10px;
-    }
-
-    .step-list li {
-      display: flex;
-      gap: 10px;
-      font-size: 14px;
+    .fee-note {
+      font-size: 13px;
       color: var(--fog-dark-gray);
     }
 
-    .step-num {
-      width: 22px;
-      height: 22px;
-      flex-shrink: 0;
-      background-color: var(--fog-dark-blue);
-      color: var(--fog-white);
-      font-size: 12px;
-      font-weight: 700;
-      border-radius: var(--fog-radius-btn);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      margin-top: 1px;
-    }
-
-    .zelle-qr-box {
+    .promo-row {
+      margin-top: 14px;
+      font-size: 13px;
+      color: var(--fog-dark-gray);
       text-align: center;
-      background-color: var(--fog-surface);
-      border: 1px solid var(--fog-gray);
-      border-radius: var(--fog-radius-btn);
-      padding: 12px;
     }
 
-    .zelle-qr-box img {
-      margin: 0 auto 8px auto;
-      border: 1px solid var(--fog-gray);
-      border-radius: var(--fog-radius-btn);
-      background-color: var(--fog-white);
+    .promo-row a {
+      font-weight: 700;
+      color: var(--fog-blue);
+      text-decoration: underline;
     }
 
-    .zelle-qr-caption {
+    .trust-strip {
+      margin-top: 18px;
+      padding-top: 14px;
+      border-top: 1px solid var(--fog-gray);
       font-size: 12px;
-      color: var(--fog-dark-gray);
+      font-weight: 600;
+      color: var(--fog-dark-blue);
+      letter-spacing: 0.03em;
+      text-align: center;
     }
 
     /* Secondary Card */
     .door-box {
       background-color: var(--fog-surface);
       border: 1px solid var(--fog-gray);
+      border-left: 4px solid var(--fog-dark-blue);
       border-radius: var(--fog-radius-btn);
       padding: 14px;
-      margin: 18px 0;
+      margin: 16px 0 18px;
       font-size: 14px;
     }
 
@@ -946,13 +848,6 @@
 
     /* Responsive Breakpoints */
     @media (min-width: 640px) {
-      .calc-row {
-        grid-template-columns: auto 1fr;
-        align-items: end;
-      }
-      .zelle-steps-qr {
-        grid-template-columns: 1fr 200px;
-      }
       .lineup-grid {
         grid-template-columns: repeat(2, 1fr);
       }
@@ -1031,7 +926,7 @@
             <span class="fact-tag">21+ With ID</span>
           </div>
           <div class="hero-actions">
-            <a href="#tickets" class="btn btn-primary">Get $20 Tickets (Zero Fees)</a>
+            <a href="#tickets" class="btn btn-primary">Get $20 Advance Tickets</a>
             <a href="#details" class="btn btn-outline-light">Add to Calendar</a>
             <button type="button" id="hero-share-btn" class="btn btn-outline-light">Share</button>
           </div>
@@ -1053,69 +948,59 @@
         </div>
 
         <div class="tickets-grid">
-          <!-- Primary: Zero-Fee Zelle -->
-          <article class="card card--featured" aria-labelledby="zelle-heading">
-            <span class="card-badge">Best Value &middot; $0 Fees</span>
-            <h3 id="zelle-heading">Pay With Zelle &mdash; $20 Flat</h3>
-            <p class="card-sub">Zero ticketing or card fees &mdash; 100% goes straight to SF Fog RFC.</p>
+          <!-- Primary: Direct Forbidden Tickets Checkout -->
+          <article class="card card--featured" aria-labelledby="ga-heading">
+            <span class="card-badge">Advance Tickets &middot; Instant QR Code</span>
+            <h3 id="ga-heading">General Admission &mdash; $20</h3>
+            <p class="card-sub">Choose your tickets right here and go straight to secure Stripe card checkout. Your QR code ticket is emailed immediately for fast entry at The Stud.</p>
 
             <div class="calc-panel">
-              <div class="calc-row">
-                <div>
-                  <span class="field-label">Tickets ($20 each)</span>
-                  <div class="qty-wrap">
-                    <div class="qty-control" role="group" aria-label="Ticket quantity">
-                      <button type="button" id="qty-minus" class="qty-btn" aria-label="Decrease ticket quantity">&minus;</button>
-                      <span id="qty-display" class="qty-value" aria-live="polite">1</span>
-                      <button type="button" id="qty-plus" class="qty-btn" aria-label="Increase ticket quantity">+</button>
-                    </div>
-                    <span id="total-display" class="total-readout" aria-live="polite">$20 total</span>
-                  </div>
+              <span class="field-label">Select Ticket Quantity ($20 each)</span>
+              <div class="qty-wrap">
+                <div class="qty-control" role="group" aria-label="Ticket quantity">
+                  <button type="button" id="qty-minus" class="qty-btn" aria-label="Decrease ticket quantity">&minus;</button>
+                  <span id="qty-display" class="qty-value" aria-live="polite">1</span>
+                  <button type="button" id="qty-plus" class="qty-btn" aria-label="Increase ticket quantity">+</button>
                 </div>
-                <div>
-                  <label for="guest-name-input" class="field-label">Guest Name for Door List (Optional)</label>
-                  <input type="text" id="guest-name-input" class="text-input" placeholder="e.g. Alex Rivera" maxlength="60" autocomplete="name">
-                </div>
+                <span id="total-display" class="total-readout" aria-live="polite">$20 total</span>
               </div>
+              <p class="fee-note">+ Forbidden Tickets service &amp; card fees at checkout &middot; $25 at the door</p>
             </div>
 
-            <div class="copy-box">
-              <span class="field-label">1. Official Zelle Recipient</span>
-              <div class="copy-box__val" id="zelle-email">clubhouse@fogrugby.com</div>
-              <div class="verified-note">&#10003; Verified: THE SAN FRANCISCO FOG RUGBY FOOTBALL Accounts</div>
-              <button type="button" id="copy-email-btn" class="btn btn-primary">Copy clubhouse@fogrugby.com</button>
-            </div>
+            <form id="ft-checkout-form" method="post" action="https://forbiddentickets.com/events/san-francisco-fog-rugby/370331a7da">
+              <input type="hidden" name="eventproducer" value="SF Fog Rugby">
+              <input type="hidden" name="eventid" value="events/san-francisco-fog-rugby/370331a7da">
+              <input type="hidden" name="numberoftickets" value="bundle">
+              <input type="hidden" name="tickettype" value="bundle">
+              <input type="hidden" name="ticketid" value="bundle">
+              <input type="hidden" name="tickettitle" value="bundle">
+              <input type="hidden" name="ticketprice" value="bundle">
+              <input type="hidden" name="ticketcodegiven" value="bundle">
+              <input type="hidden" id="ft-ticketbundle" name="ticketbundle" value="">
+              <input type="hidden" name="numberofticketsavailable" value="364">
+              <input type="hidden" name="gettickets" value="Buy">
+              <button type="submit" id="ft-submit-btn" class="btn btn-primary" style="width:100%;">Checkout &mdash; 1 Ticket ($20) &rsaquo;</button>
+            </form>
 
-            <div class="copy-box">
-              <span class="field-label">2. Zelle Payment Memo</span>
-              <div class="copy-box__val" id="zelle-memo">Jingle Balls - 1 ticket</div>
-              <button type="button" id="copy-memo-btn" class="btn btn-outline-blue">Copy Zelle Memo</button>
-            </div>
+            <p class="promo-row">
+              Have a promo code?
+              <a id="promo-link" href="https://forbiddentickets.com/events/san-francisco-fog-rugby/370331a7da" target="_blank" rel="noopener noreferrer">Apply it on Forbidden Tickets &rsaquo;</a>
+            </p>
 
-            <div class="zelle-steps-qr">
-              <ol class="step-list">
-                <li><span class="step-num">1</span><span>Tap <strong>Copy clubhouse@fogrugby.com</strong> above.</span></li>
-                <li><span class="step-num">2</span><span>Open your banking app &rarr; <strong>Zelle &rarr; Send</strong> <strong id="step-amount">$20</strong> with the memo above.</span></li>
-                <li><span class="step-num">3</span><span>Bring photo ID (and keep your Zelle confirmation handy) for check-in at The Stud door.</span></li>
-              </ol>
-              <div class="zelle-qr-box">
-                <img src="https://events.fogrugby.com/assets/qr/zelle-clubhouse.png" width="180" height="180" loading="lazy" alt="Zelle QR code for clubhouse@fogrugby.com">
-                <p class="zelle-qr-caption">On desktop? Scan from your banking app's Zelle screen.</p>
-              </div>
+            <div class="trust-strip">
+              Instant QR ticket by email &middot; Powered by Stripe via Forbidden Tickets &middot; 100% of proceeds support SF Fog RFC
             </div>
           </article>
 
-          <!-- Secondary: Card / Instant QR -->
-          <aside class="card card--secondary" aria-labelledby="card-heading">
-            <span class="card-badge card-badge--dark">Credit / Debit &middot; Emailed QR</span>
-            <h3 id="card-heading">Pay by Card &mdash; Instant QR</h3>
-            <p class="card-sub">Prefer credit or debit with an emailed QR code? Buy advance tickets on Forbidden Tickets ($20 + ~$2.48 ticketing &amp; card fees).</p>
-
-            <a id="card-ticket-btn" href="https://forbiddentickets.com/events/san-francisco-fog-rugby/370331a7da" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark" style="width:100%;">Buy Card Tickets ($20 + fees) &rsaquo;</a>
+          <!-- Secondary: Door Entry & Support -->
+          <aside class="card card--secondary" aria-labelledby="door-heading">
+            <span class="card-badge card-badge--dark">At the Door &amp; Ways to Help</span>
+            <h3 id="door-heading">Door Entry &amp; Support</h3>
+            <p class="card-sub">Save $5 by locking in your advance ticket online before doors open at The Stud.</p>
 
             <div class="door-box">
               <strong>$25 at the door</strong><br>
-              Friday, Dec 18 starting at 9:00 PM at The Stud (21+ with valid photo ID).
+              Friday, Dec 18 starting at 9:00 PM at The Stud (1123 Folsom St, 21+ with valid photo ID).
             </div>
 
             <div class="extra-links">
@@ -1199,7 +1084,7 @@
             </dl>
             <div class="action-cluster">
               <a href="https://maps.google.com/?q=1123+Folsom+Street,+San+Francisco,+CA+94103" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Open in Google Maps</a>
-              <a id="gcal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Jingle+Balls+Out%21+Ball+2026+%E2%80%94+SF+Fog+RFC&amp;dates=20261219T050000Z/20261219T100000Z&amp;details=Annual+holiday+drag+party+and+fundraiser+for+San+Francisco+Fog+RFC.+21%2B.+%2420+advance+(%240+fees+via+Zelle)+at+https%3A%2F%2Fevents.fogrugby.com%2Fqr%2Fjingle-ball&amp;location=The+Stud%2C+1123+Folsom+Street%2C+San+Francisco%2C+CA+94103" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark">Add to Google Calendar</a>
+              <a id="gcal-btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Jingle+Balls+Out%21+Ball+2026+%E2%80%94+SF+Fog+RFC&amp;dates=20261219T050000Z/20261219T100000Z&amp;details=Annual+holiday+drag+party+and+fundraiser+for+San+Francisco+Fog+RFC.+21%2B.+%2420+advance+tickets+at+https%3A%2F%2Fevents.fogrugby.com%2Fqr%2Fjingle-ball&amp;location=The+Stud%2C+1123+Folsom+Street%2C+San+Francisco%2C+CA+94103" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark">Add to Google Calendar</a>
               <button type="button" id="ics-btn" class="btn btn-outline-dark">Download .ics Invite</button>
               <button type="button" id="details-share-btn" class="btn btn-outline-blue">Share This Party</button>
             </div>
@@ -1241,7 +1126,7 @@
   <!-- Mobile Sticky Bottom CTA Bar -->
   <div class="mobile-sticky-bar" role="region" aria-label="Quick ticket jump">
     <div class="mobile-sticky-text">
-      <strong>$20 Advance &middot; $0 Fees</strong>
+      <strong>$20 Advance &middot; Instant QR</strong>
       <span>Fri Dec 18 &middot; The Stud (21+)</span>
     </div>
     <a href="#tickets" class="btn btn-primary">Get Tickets</a>
@@ -1251,11 +1136,12 @@
 
   <script>
     (function() {
-      const CARD_TICKET_URL = 'https://forbiddentickets.com/events/san-francisco-fog-rugby/370331a7da';
-      const ZELLE_EMAIL = 'clubhouse@fogrugby.com';
+      const FT_EVENT_URL = 'https://forbiddentickets.com/events/san-francisco-fog-rugby/370331a7da';
+      const FT_TICKET_ID = '9d2e4d751287a78252e108fc85a559f8';
+      const FT_TICKET_TITLE = 'General Admission Ticket';
       const PRICE_PER_TICKET = 20;
       const MIN_QTY = 1;
-      const MAX_QTY = 6;
+      const MAX_QTY = 10;
       const SHARE_URL = 'https://events.fogrugby.com/qr/jingle-ball';
 
       const urlParams = new URLSearchParams(window.location.search);
@@ -1271,48 +1157,6 @@
           '&utm_campaign=' + encodeURIComponent(utmCampaign);
       }
 
-      const cardBtn = document.getElementById('card-ticket-btn');
-      if (cardBtn) {
-        cardBtn.href = withUtms(CARD_TICKET_URL);
-        cardBtn.addEventListener('click', function() {
-          if (typeof gtag === 'function') {
-            gtag('event', 'ticket_card_click', {
-              event_category: 'jingle_ball',
-              event_label: 'forbidden_tickets',
-              value: PRICE_PER_TICKET,
-              currency: 'USD'
-            });
-          }
-          if (typeof fbq === 'function') {
-            fbq('track', 'InitiateCheckout', {
-              content_name: 'Jingle Balls Out! Ball 2026',
-              value: PRICE_PER_TICKET,
-              currency: 'USD'
-            });
-          }
-        });
-      }
-
-      const volunteerLink = document.getElementById('volunteer-link');
-      if (volunteerLink) {
-        volunteerLink.href = withUtms('https://events.fogrugby.com/qr/jingle-volunteer');
-        volunteerLink.addEventListener('click', function() {
-          if (typeof gtag === 'function') {
-            gtag('event', 'volunteer_click', { event_category: 'jingle_ball', event_label: 'volunteer_shift' });
-          }
-        });
-      }
-
-      const donateLink = document.getElementById('donate-link');
-      if (donateLink) {
-        donateLink.href = withUtms('https://events.fogrugby.com/qr/mazlo');
-        donateLink.addEventListener('click', function() {
-          if (typeof gtag === 'function') {
-            gtag('event', 'donate_click', { event_category: 'jingle_ball', event_label: 'mazlo_donation' });
-          }
-        });
-      }
-
       let toastTimer = null;
       function showToast(msg) {
         const toast = document.getElementById('toast');
@@ -1325,38 +1169,28 @@
         }, 2600);
       }
 
-      function copyText(text, btn, defaultLabel, successMsg) {
-        function onCopied() {
-          showToast(successMsg);
-          if (btn) {
-            btn.classList.add('btn-copied');
-            btn.textContent = 'Copied!';
-            setTimeout(function() {
-              btn.classList.remove('btn-copied');
-              btn.textContent = defaultLabel;
-            }, 2500);
-          }
-        }
-
+      function copyUrlFallback(text, successMsg) {
         if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(text).then(onCopied).catch(function() {
-            fallbackCopy(text, onCopied);
+          navigator.clipboard.writeText(text).then(function() {
+            showToast(successMsg);
+          }).catch(function() {
+            legacyCopy(text, successMsg);
           });
         } else {
-          fallbackCopy(text, onCopied);
+          legacyCopy(text, successMsg);
         }
       }
 
-      function fallbackCopy(text, onSuccess) {
+      function legacyCopy(text, successMsg) {
         const input = document.createElement('input');
         input.value = text;
         document.body.appendChild(input);
         input.select();
         try {
           document.execCommand('copy');
-          onSuccess();
+          showToast(successMsg);
         } catch (err) {
-          showToast('Copy manually: ' + text);
+          showToast('Link: ' + text);
         }
         document.body.removeChild(input);
       }
@@ -1364,22 +1198,29 @@
       let qty = 1;
       const qtyDisplay = document.getElementById('qty-display');
       const totalDisplay = document.getElementById('total-display');
-      const stepAmount = document.getElementById('step-amount');
-      const guestInput = document.getElementById('guest-name-input');
-      const memoDisplay = document.getElementById('zelle-memo');
+      const bundleInput = document.getElementById('ft-ticketbundle');
+      const submitBtn = document.getElementById('ft-submit-btn');
 
-      function buildMemo() {
-        const unit = qty === 1 ? 'ticket' : 'tickets';
-        const name = guestInput ? guestInput.value.trim() : '';
-        return name ? ('Jingle Balls - ' + qty + ' ' + unit + ' - ' + name) : ('Jingle Balls - ' + qty + ' ' + unit);
+      function serializeBundle() {
+        return JSON.stringify([{
+          ticketid: FT_TICKET_ID,
+          ticketprice: String(PRICE_PER_TICKET),
+          numberoftickets: String(qty),
+          tickettype: 'singleticket',
+          ticketcodegiven: '',
+          tickettitle: FT_TICKET_TITLE,
+          ticketoverridescapacity: false,
+          ticketdontcounttowardscapacity: false
+        }]);
       }
 
       function syncTicketUI() {
         const total = qty * PRICE_PER_TICKET;
+        const unit = qty === 1 ? 'Ticket' : 'Tickets';
         if (qtyDisplay) qtyDisplay.textContent = String(qty);
         if (totalDisplay) totalDisplay.textContent = '$' + total + ' total';
-        if (stepAmount) stepAmount.textContent = '$' + total;
-        if (memoDisplay) memoDisplay.textContent = buildMemo();
+        if (bundleInput) bundleInput.value = serializeBundle();
+        if (submitBtn) submitBtn.textContent = 'Checkout \u2014 ' + qty + ' ' + unit + ' ($' + total + ') \u203A';
       }
 
       const minusBtn = document.getElementById('qty-minus');
@@ -1400,45 +1241,61 @@
           }
         });
       }
-      if (guestInput) {
-        guestInput.addEventListener('input', syncTicketUI);
-      }
 
-      const copyEmailBtn = document.getElementById('copy-email-btn');
-      if (copyEmailBtn) {
-        copyEmailBtn.addEventListener('click', function() {
-          copyText(ZELLE_EMAIL, copyEmailBtn, 'Copy clubhouse@fogrugby.com', 'Copied clubhouse@fogrugby.com!');
+      const checkoutForm = document.getElementById('ft-checkout-form');
+      if (checkoutForm) {
+        checkoutForm.addEventListener('submit', function() {
+          if (bundleInput) bundleInput.value = serializeBundle();
+          const total = qty * PRICE_PER_TICKET;
           if (typeof gtag === 'function') {
-            gtag('event', 'zelle_copy_email', {
-              event_category: 'jingle_ball',
-              event_label: ZELLE_EMAIL,
-              value: qty * PRICE_PER_TICKET,
-              currency: 'USD'
+            gtag('event', 'begin_checkout', {
+              currency: 'USD',
+              value: total,
+              items: [{
+                item_id: FT_TICKET_ID,
+                item_name: FT_TICKET_TITLE,
+                price: PRICE_PER_TICKET,
+                quantity: qty
+              }]
             });
           }
           if (typeof fbq === 'function') {
             fbq('track', 'InitiateCheckout', {
-              content_name: 'Jingle Balls Out! Ball 2026 (Zelle)',
+              content_name: 'Jingle Balls Out! Ball 2026',
               num_items: qty,
-              value: qty * PRICE_PER_TICKET,
+              value: total,
               currency: 'USD'
             });
           }
         });
       }
 
-      const copyMemoBtn = document.getElementById('copy-memo-btn');
-      if (copyMemoBtn) {
-        copyMemoBtn.addEventListener('click', function() {
-          const memo = buildMemo();
-          copyText(memo, copyMemoBtn, 'Copy Zelle Memo', 'Copied Zelle memo!');
+      const promoLink = document.getElementById('promo-link');
+      if (promoLink) {
+        promoLink.href = withUtms(FT_EVENT_URL);
+        promoLink.addEventListener('click', function() {
           if (typeof gtag === 'function') {
-            gtag('event', 'zelle_copy_memo', {
-              event_category: 'jingle_ball',
-              event_label: memo,
-              value: qty * PRICE_PER_TICKET,
-              currency: 'USD'
-            });
+            gtag('event', 'promo_code_click', { event_category: 'jingle_ball', event_label: 'forbidden_tickets_promo' });
+          }
+        });
+      }
+
+      const volunteerLink = document.getElementById('volunteer-link');
+      if (volunteerLink) {
+        volunteerLink.href = withUtms('https://events.fogrugby.com/qr/jingle-volunteer');
+        volunteerLink.addEventListener('click', function() {
+          if (typeof gtag === 'function') {
+            gtag('event', 'volunteer_click', { event_category: 'jingle_ball', event_label: 'volunteer_shift' });
+          }
+        });
+      }
+
+      const donateLink = document.getElementById('donate-link');
+      if (donateLink) {
+        donateLink.href = withUtms('https://events.fogrugby.com/qr/mazlo');
+        donateLink.addEventListener('click', function() {
+          if (typeof gtag === 'function') {
+            gtag('event', 'donate_click', { event_category: 'jingle_ball', event_label: 'mazlo_donation' });
           }
         });
       }
@@ -1467,7 +1324,7 @@
             'DTEND:20261219T100000Z',
             'SUMMARY:Jingle Balls Out! Ball 2026 — SF Fog RFC',
             'LOCATION:The Stud\\, 1123 Folsom Street\\, San Francisco\\, CA 94103',
-            'DESCRIPTION:Annual holiday drag party and fundraiser for San Francisco Fog RFC (21+). $20 advance ($0 fees via Zelle) / $25 door. Tickets: https://events.fogrugby.com/qr/jingle-ball',
+            'DESCRIPTION:Annual holiday drag party and fundraiser for San Francisco Fog RFC (21+). $20 advance / $25 door. Tickets: https://events.fogrugby.com/qr/jingle-ball',
             'URL:https://events.fogrugby.com/qr/jingle-ball',
             'END:VEVENT',
             'END:VCALENDAR'
@@ -1495,11 +1352,11 @@
         if (navigator.share) {
           navigator.share({
             title: 'Jingle Balls Out! Ball 2026 — SF Fog RFC',
-            text: 'Fri Dec 18 (9 PM – 2 AM) at The Stud, SF. Drag, beats, Go-Go Elves & $20 advance tickets ($0 fees via Zelle).',
+            text: 'Fri Dec 18 (9 PM – 2 AM) at The Stud, SF. Drag, beats, Go-Go Elves & $20 advance tickets.',
             url: SHARE_URL
           }).catch(function() {});
         } else {
-          copyText(SHARE_URL, null, '', 'Event link copied to clipboard!');
+          copyUrlFallback(SHARE_URL, 'Event link copied to clipboard!');
         }
       }
 
