@@ -827,6 +827,17 @@ events:
     Facebook: https://www.facebook.com/groups/139383596170951/
     Map: https://maps.app.goo.gl/D8iDm2Q5WLorWvwK7
   url: https://chat.whatsapp.com/Hou5lyxuAIRLQS6Pfne2Bt?mode=wwt
+- id: 2026-12-25-tenderloin-tessies-christmas-dinner
+  civicrm_id: 133
+  title: Tenderloin Tessie's Christmas Holiday Dinner
+  date: '2026-12-25'
+  time: '10:30'
+  end_time: '16:00'
+  location: First Unitarian Church, 1187 Franklin St, San Francisco 94109
+  category: community
+  status: confirmed
+  notes: 'Volunteer with Fog Rugby at Tenderloin Tessie''s Christmas Holiday Dinner. Shift 1: 10:30 AM – 1:30 PM; Shift 2: 1:00 PM – 4:00 PM. Sign up: https://form.jotform.com/263418922606157'
+  url: https://form.jotform.com/263418922606157
 - id: 2026-09-13-drop-in-touch-st-marys-optional-20261227
   civicrm_id: 16
   title: Sunday Drop-In Touch (SF Vintage) [Optional]
@@ -875,6 +886,14 @@ events:
     Facebook: https://www.facebook.com/groups/139383596170951/
     Map: https://maps.app.goo.gl/D8iDm2Q5WLorWvwK7
   url: https://chat.whatsapp.com/Hou5lyxuAIRLQS6Pfne2Bt?mode=wwt
+- id: 2027-01-10-board-meeting
+  civicrm_id: 134
+  title: January Board Meeting
+  date: '2027-01-10'
+  location: In person — San Francisco (location TBC), San Francisco
+  category: board
+  status: confirmed
+  notes: January Board Meeting (in person). Exact time and location TBC in club chat. All members welcome; send questions in advance to secretary@fogrugby.com.
 - id: 2026-09-13-drop-in-touch-st-marys-optional-20270110
   civicrm_id: 18
   title: Sunday Drop-In Touch (SF Vintage) [Optional]
@@ -899,6 +918,41 @@ events:
     Facebook: https://www.facebook.com/groups/139383596170951/
     Map: https://maps.app.goo.gl/D8iDm2Q5WLorWvwK7
   url: https://chat.whatsapp.com/Hou5lyxuAIRLQS6Pfne2Bt?mode=wwt
+- id: 2027-01-19-regular-season-practice-begins
+  civicrm_id: 112
+  title: Regular Season practice begins
+  date: '2027-01-12'
+  location: San Francisco, San Francisco, San Francisco
+  category: training
+  status: confirmed
+- id: 2026-27-training-tue-20270112
+  civicrm_id: 129
+  title: Fog Training (Tuesday)
+  date: '2027-01-12'
+  time: '19:45'
+  end_time: '22:00'
+  venue: raymond-kimbell
+  category: training
+  status: confirmed
+  notes: Tuesdays 7:45–10:00pm at Raymond Kimbell. Regular-season practice resumes Tue 12 Jan 2027.
+- id: 2026-27-training-20270114
+  civicrm_id: 130
+  title: Fog Training (Thursday)
+  date: '2027-01-14'
+  time: '19:45'
+  end_time: '22:00'
+  venue: crocker-amazon
+  category: training
+  status: confirmed
+  notes: Thursdays 7:45–10:00pm at Crocker Amazon, then drinks at Pilsner Inn. Regular-season practice resumes Tue 12 Jan 2027.
+- id: 2027-01-16-ucsc-away
+  civicrm_id: 131
+  title: 'Non-League: UC Santa Cruz (B/C) vs Fog Rugby (A)'
+  date: '2027-01-16'
+  location: TBC - Santa Cruz, Santa Cruz
+  category: fixture
+  status: confirmed
+  notes: Non-league match away vs. UC Santa Cruz B/C side. Kickoff & field TBC.
 - id: 2026-09-13-drop-in-touch-st-marys-optional-20270117
   civicrm_id: 19
   title: Sunday Drop-In Touch (SF Vintage) [Optional]
@@ -923,13 +977,6 @@ events:
     Facebook: https://www.facebook.com/groups/139383596170951/
     Map: https://maps.app.goo.gl/D8iDm2Q5WLorWvwK7
   url: https://chat.whatsapp.com/Hou5lyxuAIRLQS6Pfne2Bt?mode=wwt
-- id: 2027-01-19-regular-season-practice-begins
-  civicrm_id: 112
-  title: Regular Season practice begins
-  date: '2027-01-19'
-  location: San Francisco, San Francisco, San Francisco
-  category: training
-  status: confirmed
 - id: 2026-27-training-tue-20270119
   civicrm_id: 81
   title: Fog Training (Tuesday)
@@ -939,7 +986,7 @@ events:
   venue: raymond-kimbell
   category: training
   status: confirmed
-  notes: Tuesdays 7:45–10:00pm at Raymond Kimbell. Regular-season practice resumes 19 Jan 2027. Holiday break dates are best-guess — edit exdates once the coaches confirm.
+  notes: Tuesdays 7:45–10:00pm at Raymond Kimbell. Regular-season practice resumes Tue 12 Jan 2027.
 - id: 2026-27-training-20270121
   civicrm_id: 56
   title: Fog Training (Thursday)
@@ -949,7 +996,7 @@ events:
   venue: crocker-amazon
   category: training
   status: confirmed
-  notes: Thursdays 7:45–10:00pm at Crocker Amazon, then drinks at Pilsner Inn. Regular-season practice resumes 19 Jan 2027. Holiday break dates are best-guess — edit exdates once the coaches confirm.
+  notes: Thursdays 7:45–10:00pm at Crocker Amazon, then drinks at Pilsner Inn. Regular-season practice resumes Tue 12 Jan 2027.
 - id: 2026-09-13-drop-in-touch-st-marys-optional-20270124
   civicrm_id: 20
   title: Sunday Drop-In Touch (SF Vintage) [Optional]
@@ -994,6 +1041,14 @@ events:
   category: training
   status: confirmed
   notes: Thursdays 7:45–10:00pm at Crocker Amazon, then drinks at Pilsner Inn. Regular-season practice resumes 19 Jan 2027. Holiday break dates are best-guess — edit exdates once the coaches confirm.
+- id: 2027-01-30-sjsu-away
+  civicrm_id: 132
+  title: 'Non-League: San Jose State vs Fog Rugby (A)'
+  date: '2027-01-30'
+  location: TBC - San Jose, San Jose
+  category: fixture
+  status: confirmed
+  notes: Non-league match away vs. San Jose State. Kickoff & field TBC.
 - id: 2026-09-13-drop-in-touch-st-marys-optional-20270131
   civicrm_id: 21
   title: Sunday Drop-In Touch (SF Vintage) [Optional]
@@ -1800,3 +1855,12 @@ events:
     Facebook: https://www.facebook.com/groups/139383596170951/
     Map: https://maps.app.goo.gl/D8iDm2Q5WLorWvwK7
   url: https://chat.whatsapp.com/Hou5lyxuAIRLQS6Pfne2Bt?mode=wwt
+- id: 2027-05-28-igr-noram
+  civicrm_id: 126
+  title: IGR NorAm 2027 — Ogden, Utah
+  start: '2027-05-28'
+  end: '2027-05-31'
+  location: Ogden, UT, Ogden
+  category: tournament
+  status: confirmed
+  notes: 'Memorial Day weekend in Ogden, Utah. Fri May 28: check-in & opening ceremony. Sat May 29: pool matches. Sun May 30: playoffs, finals & closing ceremony. Mon May 31: travel home. Defending our NorAm Cup title!'

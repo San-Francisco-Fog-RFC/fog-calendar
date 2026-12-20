@@ -859,6 +859,22 @@
     }
   },
   {
+    "id": "2026-12-25-tenderloin-tessies-christmas-dinner",
+    "title": "Tenderloin Tessie's Christmas Holiday Dinner",
+    "allDay": false,
+    "start": "2026-12-25T10:30:00-08:00",
+    "end": "2026-12-25T16:00:00-08:00",
+    "url": "https://form.jotform.com/263418922606157",
+    "extendedProps": {
+      "uid": "2026-12-25-tenderloin-tessies-christmas-dinner@fogrugby.com",
+      "location": "First Unitarian Church, 1187 Franklin St, San Francisco 94109",
+      "description": "Volunteer with Fog Rugby at Tenderloin Tessie's Christmas Holiday Dinner. Shift 1: 10:30 AM – 1:30 PM; Shift 2: 1:00 PM – 4:00 PM. Sign up: https://form.jotform.com/263418922606157",
+      "image": "https://events.fogrugby.com/assets/img/fog-coat-of-arms.png",
+      "category": "community",
+      "status": "confirmed"
+    }
+  },
+  {
     "id": "2026-09-13-drop-in-touch-st-marys-optional-20261227",
     "title": "Sunday Drop-In Touch (SF Vintage) [Optional]",
     "allDay": false,
@@ -891,6 +907,22 @@
     }
   },
   {
+    "id": "2027-01-10-board-meeting",
+    "title": "January Board Meeting",
+    "allDay": true,
+    "start": "2027-01-10",
+    "end": "2027-01-11",
+    "url": "https://www.fogrugby.com/season-fixtures-results",
+    "extendedProps": {
+      "uid": "2027-01-10-board-meeting@fogrugby.com",
+      "location": "In person — San Francisco (location TBC), San Francisco",
+      "description": "January Board Meeting (in person). Exact time and location TBC in club chat. All members welcome; send questions in advance to secretary@fogrugby.com.",
+      "image": "https://events.fogrugby.com/assets/img/fog-coat-of-arms.png",
+      "category": "board",
+      "status": "confirmed"
+    }
+  },
+  {
     "id": "2026-09-13-drop-in-touch-st-marys-optional-20270110",
     "title": "Sunday Drop-In Touch (SF Vintage) [Optional]",
     "allDay": false,
@@ -903,6 +935,69 @@
       "description": "Cost: Free!\n\nWho Can Play:\n - Open to all ages, genders, orientations, and skill levels.\n - Completely beginner-friendly—no prior experience necessary.\n\nWhat to Bring:\n - Cleats or athletic shoes.\n - A blue or red shirt.\n\nWebsite: sfvrfc.org\nFacebook: https://www.facebook.com/groups/139383596170951/\nMap: https://maps.app.goo.gl/D8iDm2Q5WLorWvwK7",
       "image": "https://events.fogrugby.com/assets/img/fog-coat-of-arms.png",
       "category": "social",
+      "status": "confirmed"
+    }
+  },
+  {
+    "id": "2027-01-19-regular-season-practice-begins",
+    "title": "Regular Season practice begins",
+    "allDay": true,
+    "start": "2027-01-12",
+    "end": "2027-01-13",
+    "url": "https://www.fogrugby.com/season-fixtures-results",
+    "extendedProps": {
+      "uid": "2027-01-19-regular-season-practice-begins@fogrugby.com",
+      "location": "San Francisco, San Francisco, San Francisco",
+      "image": "https://events.fogrugby.com/assets/img/fog-coat-of-arms.png",
+      "category": "training",
+      "status": "confirmed"
+    }
+  },
+  {
+    "id": "2026-27-training-tue-20270112",
+    "title": "Fog Training (Tuesday)",
+    "allDay": false,
+    "start": "2027-01-12T19:45:00-08:00",
+    "end": "2027-01-12T22:00:00-08:00",
+    "url": "https://www.fogrugby.com/season-fixtures-results",
+    "extendedProps": {
+      "uid": "2026-27-training-tue-20270112@fogrugby.com",
+      "location": "Raymond Kimbell Playground Park, 1901 Geary Blvd, San Francisco, CA 94115",
+      "description": "Tuesdays 7:45–10:00pm at Raymond Kimbell. Regular-season practice resumes Tue 12 Jan 2027.",
+      "image": "https://events.fogrugby.com/assets/img/fog-coat-of-arms.png",
+      "category": "training",
+      "status": "confirmed"
+    }
+  },
+  {
+    "id": "2026-27-training-20270114",
+    "title": "Fog Training (Thursday)",
+    "allDay": false,
+    "start": "2027-01-14T19:45:00-08:00",
+    "end": "2027-01-14T22:00:00-08:00",
+    "url": "https://www.fogrugby.com/season-fixtures-results",
+    "extendedProps": {
+      "uid": "2026-27-training-20270114@fogrugby.com",
+      "location": "Crocker Amazon Soccer Fields, Moscow St & Italy Ave, San Francisco, CA 94112",
+      "description": "Thursdays 7:45–10:00pm at Crocker Amazon, then drinks at Pilsner Inn. Regular-season practice resumes Tue 12 Jan 2027.",
+      "image": "https://events.fogrugby.com/assets/img/fog-coat-of-arms.png",
+      "category": "training",
+      "status": "confirmed"
+    }
+  },
+  {
+    "id": "2027-01-16-ucsc-away",
+    "title": "Non-League: UC Santa Cruz (B/C) vs Fog Rugby (A)",
+    "allDay": true,
+    "start": "2027-01-16",
+    "end": "2027-01-17",
+    "url": "https://www.fogrugby.com/season-fixtures-results",
+    "extendedProps": {
+      "uid": "2027-01-16-ucsc-away@fogrugby.com",
+      "location": "TBC - Santa Cruz, Santa Cruz",
+      "description": "Non-league match away vs. UC Santa Cruz B/C side. Kickoff & field TBC.",
+      "image": "https://events.fogrugby.com/assets/img/fog-coat-of-arms.png",
+      "category": "fixture",
       "status": "confirmed"
     }
   },
@@ -923,21 +1018,6 @@
     }
   },
   {
-    "id": "2027-01-19-regular-season-practice-begins",
-    "title": "Regular Season practice begins",
-    "allDay": true,
-    "start": "2027-01-19",
-    "end": "2027-01-20",
-    "url": "https://www.fogrugby.com/season-fixtures-results",
-    "extendedProps": {
-      "uid": "2027-01-19-regular-season-practice-begins@fogrugby.com",
-      "location": "San Francisco, San Francisco, San Francisco",
-      "image": "https://events.fogrugby.com/assets/img/fog-coat-of-arms.png",
-      "category": "training",
-      "status": "confirmed"
-    }
-  },
-  {
     "id": "2026-27-training-tue-20270119",
     "title": "Fog Training (Tuesday)",
     "allDay": false,
@@ -947,7 +1027,7 @@
     "extendedProps": {
       "uid": "2026-27-training-tue-20270119@fogrugby.com",
       "location": "Raymond Kimbell Playground Park, 1901 Geary Blvd, San Francisco, CA 94115",
-      "description": "Tuesdays 7:45–10:00pm at Raymond Kimbell. Regular-season practice resumes 19 Jan 2027. Holiday break dates are best-guess — edit exdates once the coaches confirm.",
+      "description": "Tuesdays 7:45–10:00pm at Raymond Kimbell. Regular-season practice resumes Tue 12 Jan 2027.",
       "image": "https://events.fogrugby.com/assets/img/fog-coat-of-arms.png",
       "category": "training",
       "status": "confirmed"
@@ -963,7 +1043,7 @@
     "extendedProps": {
       "uid": "2026-27-training-20270121@fogrugby.com",
       "location": "Crocker Amazon Soccer Fields, Moscow St & Italy Ave, San Francisco, CA 94112",
-      "description": "Thursdays 7:45–10:00pm at Crocker Amazon, then drinks at Pilsner Inn. Regular-season practice resumes 19 Jan 2027. Holiday break dates are best-guess — edit exdates once the coaches confirm.",
+      "description": "Thursdays 7:45–10:00pm at Crocker Amazon, then drinks at Pilsner Inn. Regular-season practice resumes Tue 12 Jan 2027.",
       "image": "https://events.fogrugby.com/assets/img/fog-coat-of-arms.png",
       "category": "training",
       "status": "confirmed"
@@ -1014,6 +1094,22 @@
       "description": "Thursdays 7:45–10:00pm at Crocker Amazon, then drinks at Pilsner Inn. Regular-season practice resumes 19 Jan 2027. Holiday break dates are best-guess — edit exdates once the coaches confirm.",
       "image": "https://events.fogrugby.com/assets/img/fog-coat-of-arms.png",
       "category": "training",
+      "status": "confirmed"
+    }
+  },
+  {
+    "id": "2027-01-30-sjsu-away",
+    "title": "Non-League: San Jose State vs Fog Rugby (A)",
+    "allDay": true,
+    "start": "2027-01-30",
+    "end": "2027-01-31",
+    "url": "https://www.fogrugby.com/season-fixtures-results",
+    "extendedProps": {
+      "uid": "2027-01-30-sjsu-away@fogrugby.com",
+      "location": "TBC - San Jose, San Jose",
+      "description": "Non-league match away vs. San Jose State. Kickoff & field TBC.",
+      "image": "https://events.fogrugby.com/assets/img/fog-coat-of-arms.png",
+      "category": "fixture",
       "status": "confirmed"
     }
   },
@@ -1968,6 +2064,22 @@
       "description": "Cost: Free!\n\nWho Can Play:\n - Open to all ages, genders, orientations, and skill levels.\n - Completely beginner-friendly—no prior experience necessary.\n\nWhat to Bring:\n - Cleats or athletic shoes.\n - A blue or red shirt.\n\nWebsite: sfvrfc.org\nFacebook: https://www.facebook.com/groups/139383596170951/\nMap: https://maps.app.goo.gl/D8iDm2Q5WLorWvwK7",
       "image": "https://events.fogrugby.com/assets/img/fog-coat-of-arms.png",
       "category": "social",
+      "status": "confirmed"
+    }
+  },
+  {
+    "id": "2027-05-28-igr-noram",
+    "title": "IGR NorAm 2027 — Ogden, Utah",
+    "allDay": true,
+    "start": "2027-05-28",
+    "end": "2027-06-01",
+    "url": "https://www.fogrugby.com/season-fixtures-results",
+    "extendedProps": {
+      "uid": "2027-05-28-igr-noram@fogrugby.com",
+      "location": "Ogden, UT, Ogden",
+      "description": "Memorial Day weekend in Ogden, Utah. Fri May 28: check-in & opening ceremony. Sat May 29: pool matches. Sun May 30: playoffs, finals & closing ceremony. Mon May 31: travel home. Defending our NorAm Cup title!",
+      "image": "https://events.fogrugby.com/assets/img/fog-coat-of-arms.png",
+      "category": "tournament",
       "status": "confirmed"
     }
   }
