@@ -76,9 +76,9 @@ DAY_MAP = {
 ORGANIZER = {
     "@type": "SportsTeam",
     "name": "San Francisco Fog RFC",
-    "url": "https://www.fogrugby.com",
+    "url": "https://fogrugby.com",
     "sport": "Rugby Union",
-    "logo": "https://www.fogrugby.com/assets/crest/fog_crest_navy_crest_vector.png",
+    "logo": "https://fogrugby.com/assets/crest/fog_crest_navy_crest_vector.png",
 }
 
 VTIMEZONE = """BEGIN:VTIMEZONE
@@ -163,6 +163,44 @@ def check_source_schema(data: dict) -> list[str]:
     return errors
 
 
+def _is_street_part(text: str) -> bool:
+    low = text.lower()
+    if any(ch.isdigit() for ch in text):
+        return True
+    street_words = (
+        " street", " st", " avenue", " ave", " blvd", " boulevard",
+        " road", " rd", " drive", " dr", " way", " park", " playground",
+        " field", " fields", " center", " centre", " church", " inn",
+        " pier", " plaza", " hall", " stadium", " bar", " studio",
+    )
+    return any(w in low for w in street_words)
+
+
+def dedupe_location(text: str) -> str:
+    """Collapse repeated venue/city segments in event locations."""
+    parts = [p.strip() for p in str(text or "").split(",") if p.strip()]
+    kept: list[str] = []
+    seen: set[str] = set()
+    for p in parts:
+        low = p.lower()
+        if low in seen:
+            continue
+        if kept:
+            if any(k.lower().endswith(" - " + low) for k in kept):
+                continue
+            if len(kept) >= 2 and kept[0].lower() == low and len(kept[1].strip()) == 2 and kept[1].strip().isalpha():
+                continue
+            if low == "san francisco":
+                joined_low = ", ".join(kept).lower()
+                if "san francisco" in joined_low:
+                    continue
+                if any(tok in joined_low for tok in ("online", "http://", "https://", "tbc", "tbd", "san diego", "fresno", "redding", "marin", "chico", "santa cruz", "san jose", "ogden", "new orleans")) and not any(_is_street_part(k) for k in kept):
+                    continue
+        seen.add(low)
+        kept.append(p)
+    return ", ".join(kept)
+
+
 def resolve_events(data: dict) -> list[str]:
     """Expand series defaults and venue references into plain events, in place.
 
@@ -191,6 +229,8 @@ def resolve_events(data: dict) -> list[str]:
                 v = venues[vid]
                 r["location"] = f"{v['name']}, {v['address']}" if v.get("address") else v["name"]
                 r["_venue"] = v
+        if r.get("location"):
+            r["location"] = dedupe_location(r["location"])
         # Clubhouse event pages: the event links to its CiviCRM page and its own
         # url becomes the RSVP target (served through /go/<civicrm_id>/).
         base = data.get("event_page_base")

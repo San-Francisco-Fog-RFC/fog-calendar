@@ -63,6 +63,46 @@ def _str(dumper, s):
 _Dumper.add_representer(str, _str)
 
 
+def _is_street_part(text: str) -> bool:
+    low = text.lower()
+    if any(ch.isdigit() for ch in text):
+        return True
+    street_words = (
+        " street", " st", " avenue", " ave", " blvd", " boulevard",
+        " road", " rd", " drive", " dr", " way", " park", " playground",
+        " field", " fields", " center", " centre", " church", " inn",
+        " pier", " plaza", " hall", " stadium", " bar", " studio",
+    )
+    return any(w in low for w in street_words)
+
+
+def dedupe_location(text: str) -> str:
+    """Collapse repeated venue/city segments sent by CiviCRM."""
+    parts = [p.strip() for p in str(text or "").split(",") if p.strip()]
+    kept: list[str] = []
+    seen: set[str] = set()
+    for p in parts:
+        low = p.lower()
+        if low in seen:
+            continue
+        # Skip redundant city after "TBC - City" or "City, ST"
+        if kept:
+            if any(k.lower().endswith(" - " + low) for k in kept):
+                continue
+            if len(kept) >= 2 and kept[0].lower() == low and len(kept[1].strip()) == 2 and kept[1].strip().isalpha():
+                continue
+            # Drop CiviCRM's default trailing ", San Francisco" on online/TBD/TBC/out-of-town strings
+            if low == "san francisco":
+                joined_low = ", ".join(kept).lower()
+                if "san francisco" in joined_low:
+                    continue
+                if any(tok in joined_low for tok in ("online", "http://", "https://", "tbc", "tbd", "san diego", "fresno", "redding", "marin", "chico", "santa cruz", "san jose", "ogden", "new orleans")) and not any(_is_street_part(k) for k in kept):
+                    continue
+        seen.add(low)
+        kept.append(p)
+    return ", ".join(kept)
+
+
 def convert(export: dict, current: dict) -> list[dict]:
     venues = current.get("venues") or {}
     by_name = {v.get("name", "").strip().lower(): k for k, v in venues.items()}
@@ -82,7 +122,8 @@ def convert(export: dict, current: dict) -> list[dict]:
             else:
                 # No matching venue in events.yml: keep the address the Clubhouse sent.
                 address = (e.get("address") or "").strip()
-                row["location"] = f"{name}, {address}" if address else name
+                raw_loc = f"{name}, {address}" if address else name
+                row["location"] = dedupe_location(raw_loc)
         out.append({k: row[k] for k in KEY_ORDER if k in row})
     return out
 
