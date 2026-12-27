@@ -8,10 +8,9 @@
   
   <!-- First-Party GA4 & Meta Pixel Tracking -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-GD8T0M6RZ9"></script>
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-WTRRT4XDS5"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
+    function gtag(){dataLayer.push(arguments);if(arguments[0]==='event'&&arguments[1]){var e={event:arguments[1]},p=arguments[2];if(p&&typeof p==='object'){for(var k in p){if(Object.prototype.hasOwnProperty.call(p,k)){e[k]=p[k];}}}dataLayer.push(e);}}
     gtag('js', new Date());
 
     const urlParams = new URLSearchParams(window.location.search);
@@ -25,10 +24,6 @@
       campaign_medium: utmMedium,
       campaign_name: utmCampaign
     });
-    gtag('config', 'G-WTRRT4XDS5', {
-      page_title: 'Zelle Smart Launcher',
-      send_page_view: true
-    });
 
     // Fire dedicated QR scan conversion event
     gtag('event', 'qr_scan', {
@@ -38,19 +33,6 @@
       source_medium: utmMedium,
       campaign: utmCampaign
     });
-  </script>
-  <script>
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '1634313241415854');
-    fbq('track', 'PageView');
-    fbq('trackCustom', 'QRScan', { destination: 'zelle', medium: utmMedium });
   </script>
 
   <style>
@@ -297,6 +279,19 @@
       transform: translateX(-50%) translateY(0); opacity: 1; visibility: visible;
     }
   </style>
+  <!-- GTM (Meta, TikTok, Snap, Clarity) — events.fogrugby.com only, respects GPC/DNT -->
+  <script>
+    (function (w, d) {
+      var h = (w.location && w.location.hostname) ? w.location.hostname.toLowerCase() : '';
+      if (h !== 'events.fogrugby.com' || navigator.doNotTrack === '1' || navigator.globalPrivacyControl) { return; }
+      w.dataLayer = w.dataLayer || [];
+      w.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+      var s = d.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-5PCJCLBT';
+      d.head.appendChild(s);
+    })(window, document);
+  </script>
 </head>
 <body>
   <div class="launcher-card">

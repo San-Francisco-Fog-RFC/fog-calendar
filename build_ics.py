@@ -37,7 +37,7 @@ OUT_SCHEMA = ROOT / "docs" / "schema-events.jsonld"
 OUT_OPENAPI = ROOT / "docs" / "openapi.yaml"
 OUT_GO = ROOT / "docs" / "go"
 GO_BASE = "https://events.fogrugby.com/go/"
-GA_IDS = ("G-GD8T0M6RZ9", "G-WTRRT4XDS5")
+GA_IDS = ("G-GD8T0M6RZ9",)
 # Hosts where UTM params are pointless or could break the link
 NO_UTM_HOSTS = ("chat.whatsapp.com", "meet.google.com", "docs.google.com", "forms.gle")
 INDEX_HTML = ROOT / "docs" / "index.html"

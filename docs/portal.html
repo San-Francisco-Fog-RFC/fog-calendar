@@ -5,7 +5,7 @@
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-GD8T0M6RZ9"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
+    function gtag(){dataLayer.push(arguments);if(arguments[0]==='event'&&arguments[1]){var e={event:arguments[1]},p=arguments[2];if(p&&typeof p==='object'){for(var k in p){if(Object.prototype.hasOwnProperty.call(p,k)){e[k]=p[k];}}}dataLayer.push(e);}}
     gtag('js', new Date());
     gtag('config', 'G-GD8T0M6RZ9');
   </script>
@@ -19,6 +19,19 @@
   <link rel="stylesheet" href="assets/css/fog-chassis.css">
   <link rel="stylesheet" href="assets/css/portal-shell.css">
   <script src="assets/js/js-yaml.min.js"></script>
+  <!-- GTM (Meta, TikTok, Snap, Clarity) — events.fogrugby.com only, respects GPC/DNT -->
+  <script>
+    (function (w, d) {
+      var h = (w.location && w.location.hostname) ? w.location.hostname.toLowerCase() : '';
+      if (h !== 'events.fogrugby.com' || navigator.doNotTrack === '1' || navigator.globalPrivacyControl) { return; }
+      w.dataLayer = w.dataLayer || [];
+      w.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+      var s = d.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-5PCJCLBT';
+      d.head.appendChild(s);
+    })(window, document);
+  </script>
 </head>
 <body class="portal-page">
   <!-- 1. DRUPAL WINDOW-TOP FIXED PROGRESS PRIDE CHAPTER NAVIGATOR & MENU -->
