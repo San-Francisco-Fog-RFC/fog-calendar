@@ -864,28 +864,16 @@ events:
   url: https://chat.whatsapp.com/Hou5lyxuAIRLQS6Pfne2Bt?mode=wwt
 - id: 2026-09-13-drop-in-touch-st-marys-optional-20270103
   civicrm_id: 17
-  title: Sunday Drop-In Touch (SF Vintage) [Optional]
+  title: Sunday Drop-In Touch (SF Vintage RFC) [Optional]
   date: '2027-01-03'
   time: 09:00
   end_time: '11:00'
   venue: st-marys-rec-center
-  category: social
+  category: community
   status: confirmed
-  notes: |-
-    Cost: Free!
-
-    Who Can Play:
-     - Open to all ages, genders, orientations, and skill levels.
-     - Completely beginner-friendly—no prior experience necessary.
-
-    What to Bring:
-     - Cleats or athletic shoes.
-     - A blue or red shirt.
-
-    Website: sfvrfc.org
-    Facebook: https://www.facebook.com/groups/139383596170951/
-    Map: https://maps.app.goo.gl/D8iDm2Q5WLorWvwK7
-  url: https://chat.whatsapp.com/Hou5lyxuAIRLQS6Pfne2Bt?mode=wwt
+  notes: "COMMUNITY EVENT - Hosted by San Francisco Vintage Rugby Football Club\r\n\r\nFog Rugby is not responsible for event, please contact this group via SMS, website (sfvrfc.org) or Facebook.\r\n\r\nWHO: San Francisco Vintage Rugby Football Club is  a group of unaffiliated rugby people who gather together to play touch rugby, players of any skill, gender, age, or orientation are welcome — no experience necessary.\n\nWHEN: Every Sunday morning, 9am - 11am.\n\nWHERE: Saint Mary's Playground - https://maps.app.goo.gl/D8iDm2Q5WLorWvwK7.\n\nCOST: Free!\n\nMORE INFO:\r\n\r\n\r\n\tWear/bring cleats or athletic shoes (the pitch is grass, not astroturf)\r\n\tWear/bring a blue or red shirt (we divide into teams, Blues versus Reds)\r\n\tEvent is open to all ages, genders, orientations, and skill levels.\r\n\tCompletely beginner-friendly—no prior experience necessary."
+  url: https://sfvrfc.org/
+  image: https://sfvrfc.org/images/flyer.jpeg
 - id: 2027-01-10-board-meeting
   civicrm_id: 134
   title: January Board Meeting

@@ -2195,9 +2195,9 @@
       "url": "https://chat.whatsapp.com/Hou5lyxuAIRLQS6Pfne2Bt?mode=wwt"
     },
     {
-      "@type": "SocialEvent",
+      "@type": "Event",
       "@id": "https://events.fogrugby.com/#event-2026-09-13-drop-in-touch-st-marys-optional-20270103",
-      "name": "Sunday Drop-In Touch (SF Vintage) [Optional]",
+      "name": "Sunday Drop-In Touch (SF Vintage RFC) [Optional]",
       "startDate": "2027-01-03T09:00:00-08:00",
       "endDate": "2027-01-03T11:00:00-08:00",
       "eventStatus": "https://schema.org/EventScheduled",
@@ -2214,12 +2214,12 @@
         "price": "0",
         "priceCurrency": "USD",
         "availability": "https://schema.org/InStock",
-        "url": "https://chat.whatsapp.com/Hou5lyxuAIRLQS6Pfne2Bt?mode=wwt"
+        "url": "https://sfvrfc.org/"
       },
       "image": [
-        "https://events.fogrugby.com/assets/img/fog-coat-of-arms.png"
+        "https://sfvrfc.org/images/flyer.jpeg"
       ],
-      "description": "Cost: Free!\n\nWho Can Play:\n - Open to all ages, genders, orientations, and skill levels.\n - Completely beginner-friendly—no prior experience necessary.\n\nWhat to Bring:\n - Cleats or athletic shoes.\n - A blue or red shirt.\n\nWebsite: sfvrfc.org\nFacebook: https://www.facebook.com/groups/139383596170951/\nMap: https://maps.app.goo.gl/D8iDm2Q5WLorWvwK7",
+      "description": "COMMUNITY EVENT - Hosted by San Francisco Vintage Rugby Football Club\r\n\r\nFog Rugby is not responsible for event, please contact this group via SMS, website (sfvrfc.org) or Facebook.\r\n\r\nWHO: San Francisco Vintage Rugby Football Club is  a group of unaffiliated rugby people who gather together to play touch rugby, players of any skill, gender, age, or orientation are welcome — no experience necessary.\n\nWHEN: Every Sunday morning, 9am - 11am.\n\nWHERE: Saint Mary's Playground - https://maps.app.goo.gl/D8iDm2Q5WLorWvwK7.\n\nCOST: Free!\n\nMORE INFO:\r\n\r\n\r\n\tWear/bring cleats or athletic shoes (the pitch is grass, not astroturf)\r\n\tWear/bring a blue or red shirt (we divide into teams, Blues versus Reds)\r\n\tEvent is open to all ages, genders, orientations, and skill levels.\r\n\tCompletely beginner-friendly—no prior experience necessary.",
       "location": {
         "@type": "Place",
         "name": "St Mary's Rec Center",
@@ -2232,7 +2232,7 @@
           "addressLocality": "San Francisco"
         }
       },
-      "url": "https://chat.whatsapp.com/Hou5lyxuAIRLQS6Pfne2Bt?mode=wwt"
+      "url": "https://sfvrfc.org/"
     },
     {
       "@type": "Event",
